@@ -237,6 +237,12 @@
       ]
     },
     {
+      "domain": "103.67.252.164.nip.io",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
       "domain": "104-207-90-22.sslip.io",
       "sources": [
         "phishtank"
@@ -373,7 +379,8 @@
     {
       "domain": "193jq6xx.cn",
       "sources": [
-        "phishtank"
+        "phishtank",
+        "phishing_army"
       ]
     },
     {
@@ -563,7 +570,6 @@
     {
       "domain": "1nstagram.vercel.app",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -5994,19 +6000,7 @@
       ]
     },
     {
-      "domain": "2022-08-16t01:14:22+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2022-08-16t01:22:27+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2022-08-16t01:22:37+00:00",
       "sources": [
         "phishtank"
       ]
@@ -22818,12 +22812,6 @@
       ]
     },
     {
-      "domain": "2023-04-16t22:17:34+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2023-04-16t22:22:15+00:00",
       "sources": [
         "phishtank"
@@ -22855,12 +22843,6 @@
     },
     {
       "domain": "2023-04-16t22:45:05+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2023-04-16t22:54:38+00:00",
       "sources": [
         "phishtank"
       ]
@@ -42721,12 +42703,6 @@
     },
     {
       "domain": "2023-08-28t11:24:31+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2023-08-28t11:35:27+00:00",
       "sources": [
         "phishtank"
       ]
@@ -77887,18 +77863,6 @@
       ]
     },
     {
-      "domain": "2024-02-07t21:13:37+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2024-02-07t21:33:20+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2024-02-07t22:21:20+00:00",
       "sources": [
         "phishtank"
@@ -87512,12 +87476,6 @@
     },
     {
       "domain": "2024-03-18t12:17:18+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2024-03-18t12:19:32+00:00",
       "sources": [
         "phishtank"
       ]
@@ -99758,12 +99716,6 @@
     },
     {
       "domain": "2024-05-16t19:11:49+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2024-05-16t19:17:32+00:00",
       "sources": [
         "phishtank"
       ]
@@ -123037,18 +122989,6 @@
       ]
     },
     {
-      "domain": "2024-07-28t02:28:54+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2024-07-28t02:33:16+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2024-07-28t02:33:17+00:00",
       "sources": [
         "phishtank"
@@ -123385,12 +123325,6 @@
       ]
     },
     {
-      "domain": "2024-07-30t06:44:00+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2024-07-30t06:45:29+00:00",
       "sources": [
         "phishtank"
@@ -123404,12 +123338,6 @@
     },
     {
       "domain": "2024-07-30t06:53:01+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2024-07-30t06:53:02+00:00",
       "sources": [
         "phishtank"
       ]
@@ -126092,12 +126020,6 @@
     },
     {
       "domain": "2024-08-04t05:56:50+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2024-08-04t05:59:47+00:00",
       "sources": [
         "phishtank"
       ]
@@ -156667,18 +156589,6 @@
       ]
     },
     {
-      "domain": "2024-09-16t13:18:55+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2024-09-16t13:23:30+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2024-09-16t15:42:16+00:00",
       "sources": [
         "phishtank"
@@ -185803,12 +185713,6 @@
       ]
     },
     {
-      "domain": "2024-12-12t15:29:27+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2024-12-12t15:30:10+00:00",
       "sources": [
         "phishtank"
@@ -197005,18 +196909,6 @@
       ]
     },
     {
-      "domain": "2025-02-27t23:20:55+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2025-02-27t23:31:46+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2025-02-28t00:22:23+00:00",
       "sources": [
         "phishtank"
@@ -199976,18 +199868,6 @@
     },
     {
       "domain": "2025-03-25t18:32:22+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2025-03-25t23:32:58+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2025-03-25t23:42:38+00:00",
       "sources": [
         "phishtank"
       ]
@@ -209611,18 +209491,6 @@
       ]
     },
     {
-      "domain": "2025-06-19t15:21:26+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2025-06-19t15:22:03+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2025-06-19t17:42:46+00:00",
       "sources": [
         "phishtank"
@@ -218701,12 +218569,6 @@
       ]
     },
     {
-      "domain": "2025-08-03t15:51:24+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2025-08-03t15:51:36+00:00",
       "sources": [
         "phishtank"
@@ -219349,12 +219211,6 @@
       ]
     },
     {
-      "domain": "2025-08-07t03:12:49+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2025-08-07t03:12:53+00:00",
       "sources": [
         "phishtank"
@@ -219428,12 +219284,6 @@
     },
     {
       "domain": "2025-08-07t04:02:46+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2025-08-07t04:02:47+00:00",
       "sources": [
         "phishtank"
       ]
@@ -225056,12 +224906,6 @@
     },
     {
       "domain": "2025-09-02t18:52:16+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2025-09-03t01:15:24+00:00",
       "sources": [
         "phishtank"
       ]
@@ -255134,12 +254978,6 @@
       ]
     },
     {
-      "domain": "2026-01-28t20:45:41+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-01-29t12:29:31+00:00",
       "sources": [
         "phishtank"
@@ -278654,18 +278492,6 @@
       ]
     },
     {
-      "domain": "2026-02-20t10:30:11+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-02-20t10:32:40+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-02-20t10:42:20+00:00",
       "sources": [
         "phishtank"
@@ -279441,12 +279267,6 @@
     },
     {
       "domain": "2026-02-24t17:38:40+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-02-24t17:38:52+00:00",
       "sources": [
         "phishtank"
       ]
@@ -281001,12 +280821,6 @@
     },
     {
       "domain": "2026-03-03t23:32:56+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-03-03t23:33:01+00:00",
       "sources": [
         "phishtank"
       ]
@@ -286676,12 +286490,6 @@
       ]
     },
     {
-      "domain": "2026-04-19t15:13:20+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-04-19t15:21:57+00:00",
       "sources": [
         "phishtank"
@@ -287133,18 +286941,6 @@
     },
     {
       "domain": "2026-04-24t08:42:12+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-04-24t11:19:15+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-04-24t11:22:10+00:00",
       "sources": [
         "phishtank"
       ]
@@ -287990,18 +287786,6 @@
       ]
     },
     {
-      "domain": "2026-05-02t22:35:40+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-05-02t23:32:31+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-05-02t23:38:32+00:00",
       "sources": [
         "phishtank"
@@ -288201,18 +287985,6 @@
     },
     {
       "domain": "2026-05-04t15:42:24+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-05-04t18:54:57+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-05-04t19:02:55+00:00",
       "sources": [
         "phishtank"
       ]
@@ -289203,18 +288975,6 @@
     },
     {
       "domain": "2026-05-09t11:52:16+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-05-09t13:22:56+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-05-09t13:32:36+00:00",
       "sources": [
         "phishtank"
       ]
@@ -291770,18 +291530,6 @@
       ]
     },
     {
-      "domain": "2026-05-29t18:21:03+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-05-29t18:33:02+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-05-29t19:30:09+00:00",
       "sources": [
         "phishtank"
@@ -292191,12 +291939,6 @@
     },
     {
       "domain": "2026-06-02t05:46:41+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-06-02t05:46:48+00:00",
       "sources": [
         "phishtank"
       ]
@@ -293804,12 +293546,6 @@
       ]
     },
     {
-      "domain": "2026-06-12t20:27:02+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-06-12t20:27:03+00:00",
       "sources": [
         "phishtank"
@@ -293871,18 +293607,6 @@
     },
     {
       "domain": "2026-06-13t14:12:41+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-06-14t00:07:58+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-06-14t00:12:49+00:00",
       "sources": [
         "phishtank"
       ]
@@ -294926,12 +294650,6 @@
       ]
     },
     {
-      "domain": "2026-06-22t06:30:13+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-06-22t08:54:53+00:00",
       "sources": [
         "phishtank"
@@ -294945,12 +294663,6 @@
     },
     {
       "domain": "2026-06-22t12:52:28+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-06-22t14:03:28+00:00",
       "sources": [
         "phishtank"
       ]
@@ -295196,12 +294908,6 @@
       ]
     },
     {
-      "domain": "2026-06-25t21:02:22+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-06-25t21:03:25+00:00",
       "sources": [
         "phishtank"
@@ -295209,12 +294915,6 @@
     },
     {
       "domain": "2026-06-25t21:12:38+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-06-25t21:52:20+00:00",
       "sources": [
         "phishtank"
       ]
@@ -295353,18 +295053,6 @@
     },
     {
       "domain": "2026-06-27t15:52:18+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-06-27t23:09:32+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-06-27t23:22:46+00:00",
       "sources": [
         "phishtank"
       ]
@@ -295574,12 +295262,6 @@
       ]
     },
     {
-      "domain": "2026-06-29t02:54:42+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-06-29t03:03:24+00:00",
       "sources": [
         "phishtank"
@@ -295743,12 +295425,6 @@
     },
     {
       "domain": "2026-06-29t03:32:47+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-06-29t03:46:06+00:00",
       "sources": [
         "phishtank"
       ]
@@ -297188,12 +296864,6 @@
       ]
     },
     {
-      "domain": "2026-07-12t14:52:01+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-07-12t14:52:56+00:00",
       "sources": [
         "phishtank"
@@ -297225,12 +296895,6 @@
     },
     {
       "domain": "2026-07-12t15:03:13+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-07-12t15:03:14+00:00",
       "sources": [
         "phishtank"
       ]
@@ -297471,18 +297135,6 @@
     },
     {
       "domain": "2026-07-14t20:13:09+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-07-14t21:34:30+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-07-14t22:22:49+00:00",
       "sources": [
         "phishtank"
       ]
@@ -298238,12 +297890,6 @@
       ]
     },
     {
-      "domain": "2026-07-25t21:25:16+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-07-26t11:02:05+00:00",
       "sources": [
         "phishtank"
@@ -298263,12 +297909,6 @@
     },
     {
       "domain": "2026-07-26t17:03:05+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-07-26t17:03:06+00:00",
       "sources": [
         "phishtank"
       ]
@@ -299192,12 +298832,6 @@
       ]
     },
     {
-      "domain": "2026-08-02t18:57:05+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-08-02t18:57:14+00:00",
       "sources": [
         "phishtank"
@@ -299469,18 +299103,6 @@
     },
     {
       "domain": "2026-08-03t22:42:25+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-08-03t23:31:20+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-08-03t23:42:30+00:00",
       "sources": [
         "phishtank"
       ]
@@ -302618,12 +302240,6 @@
       ]
     },
     {
-      "domain": "2026-09-11t13:54:12+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-09-11t16:21:36+00:00",
       "sources": [
         "phishtank"
@@ -302679,12 +302295,6 @@
     },
     {
       "domain": "2026-09-11t22:01:47+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-09-11t22:41:22+00:00",
       "sources": [
         "phishtank"
       ]
@@ -302763,18 +302373,6 @@
     },
     {
       "domain": "2026-09-13t14:01:54+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-09-13t16:57:50+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-09-13t17:01:59+00:00",
       "sources": [
         "phishtank"
       ]
@@ -302943,18 +302541,6 @@
     },
     {
       "domain": "2026-09-15t18:31:12+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-09-16t02:50:38+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-09-16t03:02:07+00:00",
       "sources": [
         "phishtank"
       ]
@@ -303542,12 +303128,6 @@
       ]
     },
     {
-      "domain": "2026-09-26t06:40:41+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-09-27t01:59:16+00:00",
       "sources": [
         "phishtank"
@@ -303585,12 +303165,6 @@
     },
     {
       "domain": "2026-09-27t06:11:20+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-09-27t08:31:26+00:00",
       "sources": [
         "phishtank"
       ]
@@ -304226,18 +303800,6 @@
       ]
     },
     {
-      "domain": "2026-10-06t14:24:08+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-06t14:31:40+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-10-06t14:45:13+00:00",
       "sources": [
         "phishtank"
@@ -304826,12 +304388,6 @@
       ]
     },
     {
-      "domain": "2026-10-13t09:36:35+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-10-13t12:21:24+00:00",
       "sources": [
         "phishtank"
@@ -304857,12 +304413,6 @@
     },
     {
       "domain": "2026-10-13t13:51:23+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-13t14:11:43+00:00",
       "sources": [
         "phishtank"
       ]
@@ -305036,12 +304586,6 @@
       ]
     },
     {
-      "domain": "2026-10-15t14:40:00+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-10-15t16:54:40+00:00",
       "sources": [
         "phishtank"
@@ -305132,12 +304676,6 @@
       ]
     },
     {
-      "domain": "2026-10-16t14:51:47+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-10-16t15:11:55+00:00",
       "sources": [
         "phishtank"
@@ -305204,12 +304742,6 @@
       ]
     },
     {
-      "domain": "2026-10-16t20:39:53+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-10-16t20:41:33+00:00",
       "sources": [
         "phishtank"
@@ -305246,12 +304778,6 @@
       ]
     },
     {
-      "domain": "2026-10-18t05:49:47+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-10-18t05:51:34+00:00",
       "sources": [
         "phishtank"
@@ -305271,12 +304797,6 @@
     },
     {
       "domain": "2026-10-18t06:02:01+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-18t06:02:02+00:00",
       "sources": [
         "phishtank"
       ]
@@ -305330,12 +304850,6 @@
       ]
     },
     {
-      "domain": "2026-10-19t07:31:08+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-10-19t07:31:10+00:00",
       "sources": [
         "phishtank"
@@ -305372,19 +304886,7 @@
       ]
     },
     {
-      "domain": "2026-10-19t10:40:38+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-10-19t10:41:23+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-19t10:51:45+00:00",
       "sources": [
         "phishtank"
       ]
@@ -305643,18 +305145,6 @@
     },
     {
       "domain": "2026-10-20t19:31:42+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-20t21:01:10+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-20t21:41:33+00:00",
       "sources": [
         "phishtank"
       ]
@@ -306044,18 +305534,6 @@
       ]
     },
     {
-      "domain": "2026-10-23t04:16:42+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-23t04:21:42+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-10-23t06:33:52+00:00",
       "sources": [
         "phishtank"
@@ -306099,12 +305577,6 @@
     },
     {
       "domain": "2026-10-23t19:18:06+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-23t19:21:45+00:00",
       "sources": [
         "phishtank"
       ]
@@ -306189,18 +305661,6 @@
     },
     {
       "domain": "2026-10-24t19:11:34+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-24t23:57:16+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-25t00:02:31+00:00",
       "sources": [
         "phishtank"
       ]
@@ -306710,18 +306170,6 @@
       ]
     },
     {
-      "domain": "2026-10-28t12:19:51+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-28t13:11:37+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-10-28t13:49:59+00:00",
       "sources": [
         "phishtank"
@@ -306819,18 +306267,6 @@
     },
     {
       "domain": "2026-10-29t06:11:25+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-29t08:34:36+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-10-29t08:41:31+00:00",
       "sources": [
         "phishtank"
       ]
@@ -307430,12 +306866,6 @@
       ]
     },
     {
-      "domain": "2026-11-02t15:06:28+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-02t15:06:31+00:00",
       "sources": [
         "phishtank"
@@ -307467,18 +306897,6 @@
     },
     {
       "domain": "2026-11-02t16:11:24+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-02t16:32:54+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-02t16:41:36+00:00",
       "sources": [
         "phishtank"
       ]
@@ -308360,12 +307778,6 @@
       ]
     },
     {
-      "domain": "2026-11-06t15:34:10+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-06t17:31:30+00:00",
       "sources": [
         "phishtank"
@@ -308451,18 +307863,6 @@
     },
     {
       "domain": "2026-11-06t22:51:47+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-06t23:54:42+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-07t00:02:29+00:00",
       "sources": [
         "phishtank"
       ]
@@ -308931,18 +308331,6 @@
     },
     {
       "domain": "2026-11-09t23:35:59+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-09t23:36:09+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-09t23:41:42+00:00",
       "sources": [
         "phishtank"
       ]
@@ -309716,18 +309104,6 @@
       ]
     },
     {
-      "domain": "2026-11-13t00:05:18+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-13t00:11:52+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-13t01:02:33+00:00",
       "sources": [
         "phishtank"
@@ -309927,18 +309303,6 @@
     },
     {
       "domain": "2026-11-13t20:59:28+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-13t21:00:02+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-13t21:12:03+00:00",
       "sources": [
         "phishtank"
       ]
@@ -310370,24 +309734,6 @@
       ]
     },
     {
-      "domain": "2026-11-15t23:37:42+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-16t04:14:21+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-16t04:21:36+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-16t09:01:54+00:00",
       "sources": [
         "phishtank"
@@ -310431,12 +309777,6 @@
     },
     {
       "domain": "2026-11-16t11:01:58+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-16t11:02:13+00:00",
       "sources": [
         "phishtank"
       ]
@@ -310802,18 +310142,6 @@
       ]
     },
     {
-      "domain": "2026-11-17t10:19:38+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-17t10:34:57+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-17t10:36:12+00:00",
       "sources": [
         "phishtank"
@@ -310905,12 +310233,6 @@
     },
     {
       "domain": "2026-11-17t15:34:48+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-17t15:41:36+00:00",
       "sources": [
         "phishtank"
       ]
@@ -311702,12 +311024,6 @@
       ]
     },
     {
-      "domain": "2026-11-19t20:18:39+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-19t20:19:20+00:00",
       "sources": [
         "phishtank"
@@ -311847,12 +311163,6 @@
     },
     {
       "domain": "2026-11-20t12:17:28+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-20t12:17:46+00:00",
       "sources": [
         "phishtank"
       ]
@@ -312770,12 +312080,6 @@
       ]
     },
     {
-      "domain": "2026-11-23t10:22:33+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-23t10:22:55+00:00",
       "sources": [
         "phishtank"
@@ -312795,12 +312099,6 @@
     },
     {
       "domain": "2026-11-23t10:24:26+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-23t10:31:37+00:00",
       "sources": [
         "phishtank"
       ]
@@ -313106,24 +312404,6 @@
       ]
     },
     {
-      "domain": "2026-11-23t19:59:32+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-23t20:11:36+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-23t20:11:37+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-23t20:21:45+00:00",
       "sources": [
         "phishtank"
@@ -313203,12 +312483,6 @@
     },
     {
       "domain": "2026-11-24t04:31:10+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-24t04:34:05+00:00",
       "sources": [
         "phishtank"
       ]
@@ -313580,12 +312854,6 @@
       ]
     },
     {
-      "domain": "2026-11-24t19:05:09+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-24t19:06:50+00:00",
       "sources": [
         "phishtank"
@@ -313779,12 +313047,6 @@
     },
     {
       "domain": "2026-11-25t03:41:41+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-25t03:46:30+00:00",
       "sources": [
         "phishtank"
       ]
@@ -314546,18 +313808,6 @@
       ]
     },
     {
-      "domain": "2026-11-27t02:41:12+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-27t02:51:49+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-27t04:18:34+00:00",
       "sources": [
         "phishtank"
@@ -314714,12 +313964,6 @@
       ]
     },
     {
-      "domain": "2026-11-27t14:30:13+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-27t14:31:43+00:00",
       "sources": [
         "phishtank"
@@ -314786,12 +314030,6 @@
       ]
     },
     {
-      "domain": "2026-11-27t19:02:00+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-27t19:02:04+00:00",
       "sources": [
         "phishtank"
@@ -314805,18 +314043,6 @@
     },
     {
       "domain": "2026-11-27t19:11:37+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-27t19:28:17+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-27t19:31:48+00:00",
       "sources": [
         "phishtank"
       ]
@@ -314943,12 +314169,6 @@
     },
     {
       "domain": "2026-11-27t23:33:07+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-27t23:35:33+00:00",
       "sources": [
         "phishtank"
       ]
@@ -315344,18 +314564,6 @@
       ]
     },
     {
-      "domain": "2026-11-29t01:38:31+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-29t01:41:36+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-29t03:19:24+00:00",
       "sources": [
         "phishtank"
@@ -315638,12 +314846,6 @@
       ]
     },
     {
-      "domain": "2026-11-29t16:00:28+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-29t16:11:45+00:00",
       "sources": [
         "phishtank"
@@ -315717,12 +314919,6 @@
     },
     {
       "domain": "2026-11-29t22:27:47+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-29t22:29:04+00:00",
       "sources": [
         "phishtank"
       ]
@@ -316046,12 +315242,6 @@
       ]
     },
     {
-      "domain": "2026-11-30t16:02:35+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-30t16:14:13+00:00",
       "sources": [
         "phishtank"
@@ -316082,12 +315272,6 @@
       ]
     },
     {
-      "domain": "2026-11-30t18:13:11+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-11-30t18:43:59+00:00",
       "sources": [
         "phishtank"
@@ -316101,18 +315285,6 @@
     },
     {
       "domain": "2026-11-30t18:51:48+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-30t19:47:32+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-11-30t19:51:35+00:00",
       "sources": [
         "phishtank"
       ]
@@ -316305,18 +315477,6 @@
     },
     {
       "domain": "2026-12-01t09:11:46+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-01t11:26:06+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-01t11:31:34+00:00",
       "sources": [
         "phishtank"
       ]
@@ -316724,19 +315884,7 @@
       ]
     },
     {
-      "domain": "2026-12-02t06:45:30+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-02t06:46:52+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-02t06:51:45+00:00",
       "sources": [
         "phishtank"
       ]
@@ -316767,18 +315915,6 @@
     },
     {
       "domain": "2026-12-02t08:02:16+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-02t08:18:15+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-02t08:21:49+00:00",
       "sources": [
         "phishtank"
       ]
@@ -317570,12 +316706,6 @@
       ]
     },
     {
-      "domain": "2026-12-03t14:35:23+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-03t14:41:30+00:00",
       "sources": [
         "phishtank"
@@ -317595,12 +316725,6 @@
     },
     {
       "domain": "2026-12-03t15:59:39+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-03t16:22:06+00:00",
       "sources": [
         "phishtank"
       ]
@@ -317667,12 +316791,6 @@
     },
     {
       "domain": "2026-12-03t18:32:47+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-03t18:38:25+00:00",
       "sources": [
         "phishtank"
       ]
@@ -317840,12 +316958,6 @@
       ]
     },
     {
-      "domain": "2026-12-04t03:06:05+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-04t03:11:49+00:00",
       "sources": [
         "phishtank"
@@ -317949,12 +317061,6 @@
     },
     {
       "domain": "2026-12-04t07:02:55+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-04t07:03:11+00:00",
       "sources": [
         "phishtank"
       ]
@@ -318200,12 +317306,6 @@
       ]
     },
     {
-      "domain": "2026-12-04t10:46:57+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-04t10:46:59+00:00",
       "sources": [
         "phishtank"
@@ -318416,12 +317516,6 @@
       ]
     },
     {
-      "domain": "2026-12-04t15:50:16+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-04t16:48:49+00:00",
       "sources": [
         "phishtank"
@@ -318627,18 +317721,6 @@
     },
     {
       "domain": "2026-12-04t20:21:52+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-04t21:11:57+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-04t21:21:48+00:00",
       "sources": [
         "phishtank"
       ]
@@ -318860,12 +317942,6 @@
       ]
     },
     {
-      "domain": "2026-12-05t13:48:53+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-05t13:51:43+00:00",
       "sources": [
         "phishtank"
@@ -318873,12 +317949,6 @@
     },
     {
       "domain": "2026-12-05t14:11:32+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-05t14:11:34+00:00",
       "sources": [
         "phishtank"
       ]
@@ -319047,18 +318117,6 @@
     },
     {
       "domain": "2026-12-05t20:51:44+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-05t22:41:54+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-05t22:51:30+00:00",
       "sources": [
         "phishtank"
       ]
@@ -319646,12 +318704,6 @@
       ]
     },
     {
-      "domain": "2026-12-07t08:03:13+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-07t08:03:22+00:00",
       "sources": [
         "phishtank"
@@ -319659,12 +318711,6 @@
     },
     {
       "domain": "2026-12-07t08:21:07+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-07t09:00:30+00:00",
       "sources": [
         "phishtank"
       ]
@@ -319785,12 +318831,6 @@
     },
     {
       "domain": "2026-12-07t11:21:32+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-07t11:34:46+00:00",
       "sources": [
         "phishtank"
       ]
@@ -319917,18 +318957,6 @@
     },
     {
       "domain": "2026-12-07t15:31:36+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-07t15:43:34+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-07t15:51:43+00:00",
       "sources": [
         "phishtank"
       ]
@@ -320282,18 +319310,6 @@
       ]
     },
     {
-      "domain": "2026-12-08t07:03:19+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-08t07:11:41+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-08t07:14:05+00:00",
       "sources": [
         "phishtank"
@@ -320427,18 +319443,6 @@
     },
     {
       "domain": "2026-12-08t12:02:07+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-08t12:15:38+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-08t12:21:35+00:00",
       "sources": [
         "phishtank"
       ]
@@ -320738,12 +319742,6 @@
       ]
     },
     {
-      "domain": "2026-12-08t18:40:56+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-08t18:41:29+00:00",
       "sources": [
         "phishtank"
@@ -320912,19 +319910,7 @@
       ]
     },
     {
-      "domain": "2026-12-08t21:11:35+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-08t21:11:39+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-08t21:22:09+00:00",
       "sources": [
         "phishtank"
       ]
@@ -320990,12 +319976,6 @@
       ]
     },
     {
-      "domain": "2026-12-09t00:28:13+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-09t00:29:34+00:00",
       "sources": [
         "phishtank"
@@ -321003,12 +319983,6 @@
     },
     {
       "domain": "2026-12-09t00:31:07+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-09t00:31:46+00:00",
       "sources": [
         "phishtank"
       ]
@@ -321081,12 +320055,6 @@
     },
     {
       "domain": "2026-12-09t06:53:10+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-09t06:54:16+00:00",
       "sources": [
         "phishtank"
       ]
@@ -321296,19 +320264,7 @@
       ]
     },
     {
-      "domain": "2026-12-09t10:00:45+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-09t10:01:30+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-09t10:02:18+00:00",
       "sources": [
         "phishtank"
       ]
@@ -321386,12 +320342,6 @@
       ]
     },
     {
-      "domain": "2026-12-09t12:49:48+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-09t12:53:31+00:00",
       "sources": [
         "phishtank"
@@ -321399,12 +320349,6 @@
     },
     {
       "domain": "2026-12-09t12:56:59+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-09t13:01:54+00:00",
       "sources": [
         "phishtank"
       ]
@@ -321854,18 +320798,6 @@
       ]
     },
     {
-      "domain": "2026-12-10t05:02:32+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-10t05:03:02+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-10t05:47:31+00:00",
       "sources": [
         "phishtank"
@@ -322058,12 +320990,6 @@
       ]
     },
     {
-      "domain": "2026-12-10t10:05:59+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-10t10:06:12+00:00",
       "sources": [
         "phishtank"
@@ -322095,18 +321021,6 @@
     },
     {
       "domain": "2026-12-10t10:31:39+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-10t11:05:00+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-10t11:11:45+00:00",
       "sources": [
         "phishtank"
       ]
@@ -322790,12 +321704,6 @@
       ]
     },
     {
-      "domain": "2026-12-11t01:06:27+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-11t01:06:29+00:00",
       "sources": [
         "phishtank"
@@ -322839,18 +321747,6 @@
     },
     {
       "domain": "2026-12-11t01:31:41+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-11t01:40:30+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-11t01:51:25+00:00",
       "sources": [
         "phishtank"
       ]
@@ -323030,12 +321926,6 @@
       ]
     },
     {
-      "domain": "2026-12-11t07:43:01+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-11t07:43:03+00:00",
       "sources": [
         "phishtank"
@@ -323204,18 +322094,6 @@
       ]
     },
     {
-      "domain": "2026-12-11t13:04:41+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-11t13:11:29+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-11t13:21:01+00:00",
       "sources": [
         "phishtank"
@@ -323229,12 +322107,6 @@
     },
     {
       "domain": "2026-12-11t13:37:40+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-11t13:37:41+00:00",
       "sources": [
         "phishtank"
       ]
@@ -323361,12 +322233,6 @@
     },
     {
       "domain": "2026-12-11t14:42:34+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-11t14:46:34+00:00",
       "sources": [
         "phishtank"
       ]
@@ -323684,12 +322550,6 @@
       ]
     },
     {
-      "domain": "2026-12-11t21:54:00+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-11t21:54:04+00:00",
       "sources": [
         "phishtank"
@@ -323841,12 +322701,6 @@
     },
     {
       "domain": "2026-12-12t00:21:48+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-12t00:22:08+00:00",
       "sources": [
         "phishtank"
       ]
@@ -324056,18 +322910,6 @@
       ]
     },
     {
-      "domain": "2026-12-12t12:17:18+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-12t12:21:50+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-12t12:25:54+00:00",
       "sources": [
         "phishtank"
@@ -324111,18 +322953,6 @@
     },
     {
       "domain": "2026-12-12t14:01:55+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-12t14:48:32+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-12t14:51:30+00:00",
       "sources": [
         "phishtank"
       ]
@@ -324176,12 +323006,6 @@
       ]
     },
     {
-      "domain": "2026-12-12t15:20:48+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-12t15:21:26+00:00",
       "sources": [
         "phishtank"
@@ -324201,18 +323025,6 @@
     },
     {
       "domain": "2026-12-12t15:31:43+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-12t17:33:43+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-12t17:41:41+00:00",
       "sources": [
         "phishtank"
       ]
@@ -324308,12 +323120,6 @@
       ]
     },
     {
-      "domain": "2026-12-12t20:51:29+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-12t21:02:07+00:00",
       "sources": [
         "phishtank"
@@ -324345,18 +323151,6 @@
     },
     {
       "domain": "2026-12-12t22:02:01+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-12t22:04:05+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-12t22:11:47+00:00",
       "sources": [
         "phishtank"
       ]
@@ -324602,12 +323396,6 @@
       ]
     },
     {
-      "domain": "2026-12-13t11:59:56+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-13t12:02:20+00:00",
       "sources": [
         "phishtank"
@@ -324687,12 +323475,6 @@
     },
     {
       "domain": "2026-12-13t14:59:42+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-13t15:03:39+00:00",
       "sources": [
         "phishtank"
       ]
@@ -325125,18 +323907,6 @@
     },
     {
       "domain": "2026-12-14t07:02:28+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-14t07:09:07+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-14t07:11:39+00:00",
       "sources": [
         "phishtank"
       ]
@@ -325772,12 +324542,6 @@
       ]
     },
     {
-      "domain": "2026-12-14t18:53:36+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-14t18:53:41+00:00",
       "sources": [
         "phishtank"
@@ -326007,12 +324771,6 @@
     },
     {
       "domain": "2026-12-15t02:49:18+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-15t02:50:26+00:00",
       "sources": [
         "phishtank"
       ]
@@ -326252,18 +325010,6 @@
       ]
     },
     {
-      "domain": "2026-12-15t10:26:57+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-15t10:41:37+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-15t11:59:31+00:00",
       "sources": [
         "phishtank"
@@ -326300,19 +325046,7 @@
       ]
     },
     {
-      "domain": "2026-12-15t12:50:18+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-15t12:50:30+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-15t12:51:38+00:00",
       "sources": [
         "phishtank"
       ]
@@ -327410,12 +326144,6 @@
       ]
     },
     {
-      "domain": "2026-12-16t15:52:19+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-16t16:02:07+00:00",
       "sources": [
         "phishtank"
@@ -327465,12 +326193,6 @@
     },
     {
       "domain": "2026-12-16t16:41:39+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-16t16:42:20+00:00",
       "sources": [
         "phishtank"
       ]
@@ -327579,12 +326301,6 @@
     },
     {
       "domain": "2026-12-16t17:31:47+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-16t17:47:28+00:00",
       "sources": [
         "phishtank"
       ]
@@ -327944,12 +326660,6 @@
       ]
     },
     {
-      "domain": "2026-12-16t22:51:25+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-16t22:52:40+00:00",
       "sources": [
         "phishtank"
@@ -328022,19 +326732,7 @@
       ]
     },
     {
-      "domain": "2026-12-17t00:50:58+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-17t01:00:21+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-17t01:02:30+00:00",
       "sources": [
         "phishtank"
       ]
@@ -328214,12 +326912,6 @@
       ]
     },
     {
-      "domain": "2026-12-17t09:42:32+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-17t09:42:48+00:00",
       "sources": [
         "phishtank"
@@ -328227,12 +326919,6 @@
     },
     {
       "domain": "2026-12-17t09:51:47+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-17t09:53:34+00:00",
       "sources": [
         "phishtank"
       ]
@@ -328268,12 +326954,6 @@
       ]
     },
     {
-      "domain": "2026-12-17t10:03:35+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-17t10:10:01+00:00",
       "sources": [
         "phishtank"
@@ -328281,12 +326961,6 @@
     },
     {
       "domain": "2026-12-17t10:11:34+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-17t10:11:55+00:00",
       "sources": [
         "phishtank"
       ]
@@ -328431,12 +327105,6 @@
     },
     {
       "domain": "2026-12-17t13:42:11+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-17t13:52:52+00:00",
       "sources": [
         "phishtank"
       ]
@@ -328598,12 +327266,6 @@
       ]
     },
     {
-      "domain": "2026-12-17t17:40:38+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-17t17:41:52+00:00",
       "sources": [
         "phishtank"
@@ -328622,12 +327284,6 @@
       ]
     },
     {
-      "domain": "2026-12-17t19:19:55+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-17t19:23:51+00:00",
       "sources": [
         "phishtank"
@@ -328635,18 +327291,6 @@
     },
     {
       "domain": "2026-12-17t19:31:58+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-17t19:39:02+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-17t19:41:51+00:00",
       "sources": [
         "phishtank"
       ]
@@ -328665,12 +327309,6 @@
     },
     {
       "domain": "2026-12-17t20:09:54+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-17t20:20:39+00:00",
       "sources": [
         "phishtank"
       ]
@@ -329354,12 +327992,6 @@
       ]
     },
     {
-      "domain": "2026-12-18t14:58:52+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-18t15:01:59+00:00",
       "sources": [
         "phishtank"
@@ -329570,12 +328202,6 @@
       ]
     },
     {
-      "domain": "2026-12-19t01:51:33+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-19t02:47:56+00:00",
       "sources": [
         "phishtank"
@@ -329667,12 +328293,6 @@
     },
     {
       "domain": "2026-12-19t03:58:05+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-19t04:05:43+00:00",
       "sources": [
         "phishtank"
       ]
@@ -329774,12 +328394,6 @@
       ]
     },
     {
-      "domain": "2026-12-19t09:00:55+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-19t09:05:36+00:00",
       "sources": [
         "phishtank"
@@ -329859,12 +328473,6 @@
     },
     {
       "domain": "2026-12-19t14:18:20+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-19t14:33:21+00:00",
       "sources": [
         "phishtank"
       ]
@@ -330020,12 +328628,6 @@
       ]
     },
     {
-      "domain": "2026-12-19t18:19:28+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-19t18:19:41+00:00",
       "sources": [
         "phishtank"
@@ -330104,12 +328706,6 @@
       ]
     },
     {
-      "domain": "2026-12-19t20:18:51+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-19t20:19:12+00:00",
       "sources": [
         "phishtank"
@@ -330123,18 +328719,6 @@
     },
     {
       "domain": "2026-12-19t20:31:44+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-19t20:33:47+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-19t20:41:44+00:00",
       "sources": [
         "phishtank"
       ]
@@ -330339,12 +328923,6 @@
     },
     {
       "domain": "2026-12-20t02:10:31+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-20t02:19:17+00:00",
       "sources": [
         "phishtank"
       ]
@@ -330566,12 +329144,6 @@
       ]
     },
     {
-      "domain": "2026-12-20t09:19:02+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-20t09:19:04+00:00",
       "sources": [
         "phishtank"
@@ -330753,18 +329325,6 @@
     },
     {
       "domain": "2026-12-20t15:02:01+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-20t15:59:26+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-20t16:11:48+00:00",
       "sources": [
         "phishtank"
       ]
@@ -331214,12 +329774,6 @@
       ]
     },
     {
-      "domain": "2026-12-21t13:16:10+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-21t13:27:24+00:00",
       "sources": [
         "phishtank"
@@ -331311,12 +329865,6 @@
     },
     {
       "domain": "2026-12-21t14:43:15+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-21t14:43:43+00:00",
       "sources": [
         "phishtank"
       ]
@@ -331538,12 +330086,6 @@
       ]
     },
     {
-      "domain": "2026-12-22t03:37:14+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-22t03:38:10+00:00",
       "sources": [
         "phishtank"
@@ -331694,12 +330236,6 @@
       ]
     },
     {
-      "domain": "2026-12-22t10:55:45+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-22t10:56:18+00:00",
       "sources": [
         "phishtank"
@@ -331790,12 +330326,6 @@
       ]
     },
     {
-      "domain": "2026-12-22t12:43:58+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-22t13:32:52+00:00",
       "sources": [
         "phishtank"
@@ -331833,12 +330363,6 @@
     },
     {
       "domain": "2026-12-22t14:22:24+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-22t14:22:37+00:00",
       "sources": [
         "phishtank"
       ]
@@ -332018,12 +330542,6 @@
       ]
     },
     {
-      "domain": "2026-12-22t19:42:31+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-22t19:42:32+00:00",
       "sources": [
         "phishtank"
@@ -332061,12 +330579,6 @@
     },
     {
       "domain": "2026-12-22t20:32:51+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-22t21:19:27+00:00",
       "sources": [
         "phishtank"
       ]
@@ -332126,19 +330638,7 @@
       ]
     },
     {
-      "domain": "2026-12-22t23:44:28+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-22t23:48:04+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-23t00:11:27+00:00",
       "sources": [
         "phishtank"
       ]
@@ -332174,19 +330674,7 @@
       ]
     },
     {
-      "domain": "2026-12-23t05:48:23+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-23t07:05:51+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-23t07:09:00+00:00",
       "sources": [
         "phishtank"
       ]
@@ -332229,12 +330717,6 @@
     },
     {
       "domain": "2026-12-23t09:04:07+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-23t09:04:33+00:00",
       "sources": [
         "phishtank"
       ]
@@ -332426,12 +330908,6 @@
       ]
     },
     {
-      "domain": "2026-12-23t13:56:18+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-23t13:56:51+00:00",
       "sources": [
         "phishtank"
@@ -332475,12 +330951,6 @@
     },
     {
       "domain": "2026-12-23t15:18:09+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-23t15:43:44+00:00",
       "sources": [
         "phishtank"
       ]
@@ -332559,12 +331029,6 @@
     },
     {
       "domain": "2026-12-23t18:47:00+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-23t21:43:17+00:00",
       "sources": [
         "phishtank"
       ]
@@ -332768,12 +331232,6 @@
       ]
     },
     {
-      "domain": "2026-12-24t07:17:25+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-24t07:17:52+00:00",
       "sources": [
         "phishtank"
@@ -332901,12 +331359,6 @@
     },
     {
       "domain": "2026-12-24t09:40:34+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-24t09:41:17+00:00",
       "sources": [
         "phishtank"
       ]
@@ -333255,12 +331707,6 @@
     },
     {
       "domain": "2026-12-25t12:31:18+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-25t12:32:25+00:00",
       "sources": [
         "phishtank"
       ]
@@ -333692,12 +332138,6 @@
       ]
     },
     {
-      "domain": "2026-12-26t20:46:46+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-26t21:29:52+00:00",
       "sources": [
         "phishtank"
@@ -333717,12 +332157,6 @@
     },
     {
       "domain": "2026-12-26t22:11:51+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-26t22:31:44+00:00",
       "sources": [
         "phishtank"
       ]
@@ -333866,12 +332300,6 @@
       ]
     },
     {
-      "domain": "2026-12-27t13:46:13+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-27t13:54:16+00:00",
       "sources": [
         "phishtank"
@@ -333993,12 +332421,6 @@
     },
     {
       "domain": "2026-12-27t21:20:02+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-27t21:20:47+00:00",
       "sources": [
         "phishtank"
       ]
@@ -334311,12 +332733,6 @@
     },
     {
       "domain": "2026-12-28t07:53:10+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-28t07:53:11+00:00",
       "sources": [
         "phishtank"
       ]
@@ -334784,12 +333200,6 @@
       ]
     },
     {
-      "domain": "2026-12-28t12:49:54+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-28t12:49:55+00:00",
       "sources": [
         "phishtank"
@@ -335072,12 +333482,6 @@
       ]
     },
     {
-      "domain": "2026-12-28t17:12:21+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-28t17:15:36+00:00",
       "sources": [
         "phishtank"
@@ -335127,12 +333531,6 @@
     },
     {
       "domain": "2026-12-28t18:01:59+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-28t18:03:46+00:00",
       "sources": [
         "phishtank"
       ]
@@ -335426,12 +333824,6 @@
       ]
     },
     {
-      "domain": "2026-12-29t00:28:43+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-29t00:41:28+00:00",
       "sources": [
         "phishtank"
@@ -335546,12 +333938,6 @@
       ]
     },
     {
-      "domain": "2026-12-29t02:40:54+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-29t02:41:15+00:00",
       "sources": [
         "phishtank"
@@ -335577,12 +333963,6 @@
     },
     {
       "domain": "2026-12-29t03:19:40+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-29t03:21:28+00:00",
       "sources": [
         "phishtank"
       ]
@@ -335636,19 +334016,7 @@
       ]
     },
     {
-      "domain": "2026-12-29t05:42:13+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-29t05:46:32+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-29t06:31:24+00:00",
       "sources": [
         "phishtank"
       ]
@@ -335972,12 +334340,6 @@
       ]
     },
     {
-      "domain": "2026-12-29t13:26:03+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-29t13:30:44+00:00",
       "sources": [
         "phishtank"
@@ -336081,12 +334443,6 @@
     },
     {
       "domain": "2026-12-29t15:41:13+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-29t15:50:42+00:00",
       "sources": [
         "phishtank"
       ]
@@ -336224,12 +334580,6 @@
       ]
     },
     {
-      "domain": "2026-12-29t18:57:05+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "2026-12-29t18:57:15+00:00",
       "sources": [
         "phishtank"
@@ -336261,18 +334611,6 @@
     },
     {
       "domain": "2026-12-29t18:58:08+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-29t18:58:18+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-29t18:58:28+00:00",
       "sources": [
         "phishtank"
       ]
@@ -336327,12 +334665,6 @@
     },
     {
       "domain": "2026-12-29t19:00:08+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-29t19:00:18+00:00",
       "sources": [
         "phishtank"
       ]
@@ -336435,12 +334767,6 @@
     },
     {
       "domain": "2026-12-29t20:11:18+00:00",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "2026-12-29t20:21:30+00:00",
       "sources": [
         "phishtank"
       ]
@@ -336770,13 +335096,769 @@
       ]
     },
     {
-      "domain": "2026-12-30t07:07:29+00:00",
+      "domain": "2026-12-30t07:11:26+00:00",
       "sources": [
         "phishtank"
       ]
     },
     {
-      "domain": "2026-12-30t07:11:26+00:00",
+      "domain": "2026-12-30t07:34:03+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t07:34:04+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t07:41:19+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t08:44:49+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t08:45:08+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t08:51:30+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t08:53:07+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t09:01:55+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t09:20:07+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t09:20:10+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t09:21:25+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t09:59:27+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t10:05:26+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t10:11:23+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t10:19:04+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t10:19:07+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t10:21:25+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t11:17:55+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t11:18:08+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t11:21:16+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t11:33:02+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t11:35:03+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t11:37:02+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t11:41:15+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:06:51+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:10:47+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:11:12+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:14:51+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:15:35+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:18:54+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:19:50+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:21:10+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:23:15+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:24:31+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:25:30+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:28:48+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:30:08+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:31:28+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:41:26+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t12:56:08+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t13:01:45+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t13:19:28+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t13:20:26+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t13:21:15+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t13:22:39+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t13:31:48+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t13:37:44+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t13:37:57+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t13:41:42+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t13:43:41+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t13:51:41+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t14:03:40+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t14:03:49+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t14:04:10+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t14:11:40+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t14:26:04+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t14:31:34+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t14:33:37+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t14:41:01+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t14:41:37+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t14:52:36+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t14:54:15+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t15:01:43+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t15:17:15+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t15:17:44+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t15:21:57+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t15:38:11+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t15:38:13+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t15:41:34+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t15:49:44+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t15:49:48+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t16:01:16+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t16:01:42+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t16:11:22+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t16:22:08+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t16:31:36+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t16:48:28+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t16:52:23+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t17:11:48+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t18:24:31+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t19:39:20+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t19:39:50+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t19:40:05+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t20:25:53+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t20:30:09+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t20:39:33+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t21:03:48+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t21:53:26+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t23:19:20+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t23:19:21+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t23:19:29+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t23:19:39+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t23:23:38+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t23:24:31+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t23:24:37+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t23:25:41+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t23:50:26+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-30t23:50:28+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t00:09:54+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t00:23:44+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t00:31:44+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t00:31:49+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t00:32:51+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t01:15:39+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t01:20:44+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t01:21:22+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t01:22:43+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t01:43:14+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t02:02:12+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t02:11:36+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t02:21:42+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t02:31:45+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t02:47:54+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t03:21:50+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t04:41:32+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t04:50:59+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t04:51:18+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t04:54:45+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t05:01:50+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t05:30:12+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t05:30:25+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t05:30:33+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t05:30:40+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t05:41:25+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t05:51:20+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t06:22:31+00:00",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "2026-12-31t06:31:39+00:00",
       "sources": [
         "phishtank"
       ]
@@ -337165,13 +336247,6 @@
       "domain": "2f81cy.share-eu1.hsforms.com",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "2f83a6bc.da1q.hk",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -338246,13 +337321,6 @@
       "domain": "5.share-ap1.hsforms.com",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "5.vaultteant.date",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -341284,13 +340352,6 @@
       ]
     },
     {
-      "domain": "75nf-u5gn-4wz2eo-yxfrh-8qjz.pages.dev",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "7601671",
       "sources": [
         "phishtank"
@@ -341732,12 +340793,6 @@
     },
     {
       "domain": "7657498",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "7657681",
       "sources": [
         "phishtank"
       ]
@@ -353134,12 +352189,6 @@
     },
     {
       "domain": "8118617",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "8118678",
       "sources": [
         "phishtank"
       ]
@@ -366259,12 +365308,6 @@
     },
     {
       "domain": "8276655",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "8276675",
       "sources": [
         "phishtank"
       ]
@@ -387740,12 +386783,6 @@
       ]
     },
     {
-      "domain": "8445437",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "8445476",
       "sources": [
         "phishtank"
@@ -393789,12 +392826,6 @@
     },
     {
       "domain": "8497048",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "8497055",
       "sources": [
         "phishtank"
       ]
@@ -401668,12 +400699,6 @@
     },
     {
       "domain": "8578335",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "8578345",
       "sources": [
         "phishtank"
       ]
@@ -418180,12 +417205,6 @@
       ]
     },
     {
-      "domain": "8682484",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "8682543",
       "sources": [
         "phishtank"
@@ -418403,12 +417422,6 @@
     },
     {
       "domain": "8685331",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "8685341",
       "sources": [
         "phishtank"
       ]
@@ -420413,12 +419426,6 @@
     },
     {
       "domain": "8693481",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "8693505",
       "sources": [
         "phishtank"
       ]
@@ -446944,12 +445951,6 @@
       ]
     },
     {
-      "domain": "8762012",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "8762258",
       "sources": [
         "phishtank"
@@ -469625,12 +468626,6 @@
       ]
     },
     {
-      "domain": "8898922",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "8898926",
       "sources": [
         "phishtank"
@@ -477149,12 +476144,6 @@
       ]
     },
     {
-      "domain": "8992422",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "8992681",
       "sources": [
         "phishtank"
@@ -477293,13 +476282,6 @@
       "domain": "8zemsehbb.cc.rs6.net",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "9-205-27-59.cprapid.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -478966,12 +477948,6 @@
     },
     {
       "domain": "9029575",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9029896",
       "sources": [
         "phishtank"
       ]
@@ -485163,12 +484139,6 @@
       ]
     },
     {
-      "domain": "9132349",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9132439",
       "sources": [
         "phishtank"
@@ -491307,12 +490277,6 @@
       ]
     },
     {
-      "domain": "9173032",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9173048",
       "sources": [
         "phishtank"
@@ -491710,12 +490674,6 @@
     },
     {
       "domain": "9176478",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9176623",
       "sources": [
         "phishtank"
       ]
@@ -495611,12 +494569,6 @@
     },
     {
       "domain": "9201191",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9201559",
       "sources": [
         "phishtank"
       ]
@@ -517858,12 +516810,6 @@
       ]
     },
     {
-      "domain": "9325044",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9325802",
       "sources": [
         "phishtank"
@@ -539494,12 +538440,6 @@
       ]
     },
     {
-      "domain": "9349969",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9350090",
       "sources": [
         "phishtank"
@@ -540101,12 +539041,6 @@
     },
     {
       "domain": "9353125",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9353131",
       "sources": [
         "phishtank"
       ]
@@ -545344,12 +544278,6 @@
       ]
     },
     {
-      "domain": "9397844",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9397888",
       "sources": [
         "phishtank"
@@ -545609,12 +544537,6 @@
     },
     {
       "domain": "9402917",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9403020",
       "sources": [
         "phishtank"
       ]
@@ -546112,12 +545034,6 @@
       ]
     },
     {
-      "domain": "9412993",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9413089",
       "sources": [
         "phishtank"
@@ -546239,12 +545155,6 @@
     },
     {
       "domain": "9415104",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9415297",
       "sources": [
         "phishtank"
       ]
@@ -546995,12 +545905,6 @@
     },
     {
       "domain": "9420167",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9420279",
       "sources": [
         "phishtank"
       ]
@@ -547919,12 +546823,6 @@
       ]
     },
     {
-      "domain": "9430884",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9430908",
       "sources": [
         "phishtank"
@@ -548741,12 +547639,6 @@
       ]
     },
     {
-      "domain": "9438172",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9438224",
       "sources": [
         "phishtank"
@@ -549048,12 +547940,6 @@
     },
     {
       "domain": "9441261",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9441263",
       "sources": [
         "phishtank"
       ]
@@ -550151,12 +549037,6 @@
       ]
     },
     {
-      "domain": "9451665",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9451666",
       "sources": [
         "phishtank"
@@ -550200,12 +549080,6 @@
     },
     {
       "domain": "9452243",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9452520",
       "sources": [
         "phishtank"
       ]
@@ -550847,12 +549721,6 @@
       ]
     },
     {
-      "domain": "9459539",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9459607",
       "sources": [
         "phishtank"
@@ -551003,12 +549871,6 @@
       ]
     },
     {
-      "domain": "9462825",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9462909",
       "sources": [
         "phishtank"
@@ -551088,12 +549950,6 @@
     },
     {
       "domain": "9464167",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9464300",
       "sources": [
         "phishtank"
       ]
@@ -551285,12 +550141,6 @@
       ]
     },
     {
-      "domain": "9464969",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9465118",
       "sources": [
         "phishtank"
@@ -551442,12 +550292,6 @@
     },
     {
       "domain": "9465382",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9465418",
       "sources": [
         "phishtank"
       ]
@@ -551898,12 +550742,6 @@
     },
     {
       "domain": "9470385",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9470566",
       "sources": [
         "phishtank"
       ]
@@ -552377,12 +551215,6 @@
       ]
     },
     {
-      "domain": "9476421",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9476440",
       "sources": [
         "phishtank"
@@ -552564,12 +551396,6 @@
     },
     {
       "domain": "9479179",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9479459",
       "sources": [
         "phishtank"
       ]
@@ -553193,12 +552019,6 @@
       ]
     },
     {
-      "domain": "9487677",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9487867",
       "sources": [
         "phishtank"
@@ -553793,12 +552613,6 @@
       ]
     },
     {
-      "domain": "9494773",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9494778",
       "sources": [
         "phishtank"
@@ -553986,12 +552800,6 @@
     },
     {
       "domain": "9496096",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9496129",
       "sources": [
         "phishtank"
       ]
@@ -556080,12 +554888,6 @@
       ]
     },
     {
-      "domain": "9522807",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9523168",
       "sources": [
         "phishtank"
@@ -556129,12 +554931,6 @@
     },
     {
       "domain": "9523951",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9524038",
       "sources": [
         "phishtank"
       ]
@@ -556225,12 +555021,6 @@
     },
     {
       "domain": "9525653",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9525875",
       "sources": [
         "phishtank"
       ]
@@ -556584,12 +555374,6 @@
       ]
     },
     {
-      "domain": "9532656",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9532968",
       "sources": [
         "phishtank"
@@ -556933,12 +555717,6 @@
     },
     {
       "domain": "9539003",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9539142",
       "sources": [
         "phishtank"
       ]
@@ -557310,12 +556088,6 @@
       ]
     },
     {
-      "domain": "9543243",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9543349",
       "sources": [
         "phishtank"
@@ -557401,12 +556173,6 @@
     },
     {
       "domain": "9544455",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9544711",
       "sources": [
         "phishtank"
       ]
@@ -557514,12 +556280,6 @@
       ]
     },
     {
-      "domain": "9545458",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9545629",
       "sources": [
         "phishtank"
@@ -557539,12 +556299,6 @@
     },
     {
       "domain": "9545946",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9545947",
       "sources": [
         "phishtank"
       ]
@@ -557586,12 +556340,6 @@
       ]
     },
     {
-      "domain": "9546386",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9546387",
       "sources": [
         "phishtank"
@@ -557611,12 +556359,6 @@
     },
     {
       "domain": "9546475",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9546478",
       "sources": [
         "phishtank"
       ]
@@ -557767,12 +556509,6 @@
     },
     {
       "domain": "9547299",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9547497",
       "sources": [
         "phishtank"
       ]
@@ -558030,12 +556766,6 @@
       ]
     },
     {
-      "domain": "9548842",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9548890",
       "sources": [
         "phishtank"
@@ -558061,12 +556791,6 @@
     },
     {
       "domain": "9549275",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9549292",
       "sources": [
         "phishtank"
       ]
@@ -558115,12 +556839,6 @@
     },
     {
       "domain": "9549597",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9549654",
       "sources": [
         "phishtank"
       ]
@@ -558438,12 +557156,6 @@
       ]
     },
     {
-      "domain": "9551592",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9551644",
       "sources": [
         "phishtank"
@@ -558493,12 +557205,6 @@
     },
     {
       "domain": "9551990",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9552066",
       "sources": [
         "phishtank"
       ]
@@ -558822,12 +557528,6 @@
       ]
     },
     {
-      "domain": "9553669",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9553670",
       "sources": [
         "phishtank"
@@ -558847,12 +557547,6 @@
     },
     {
       "domain": "9553691",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9553707",
       "sources": [
         "phishtank"
       ]
@@ -559392,12 +558086,6 @@
       ]
     },
     {
-      "domain": "9555902",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9555965",
       "sources": [
         "phishtank"
@@ -559453,12 +558141,6 @@
     },
     {
       "domain": "9556048",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9556064",
       "sources": [
         "phishtank"
       ]
@@ -559735,12 +558417,6 @@
     },
     {
       "domain": "9557336",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9557338",
       "sources": [
         "phishtank"
       ]
@@ -560166,12 +558842,6 @@
       ]
     },
     {
-      "domain": "9558998",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9559019",
       "sources": [
         "phishtank"
@@ -560293,12 +558963,6 @@
     },
     {
       "domain": "9559363",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9559364",
       "sources": [
         "phishtank"
       ]
@@ -560568,18 +559232,6 @@
       ]
     },
     {
-      "domain": "9560074",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9560119",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9560177",
       "sources": [
         "phishtank"
@@ -560617,12 +559269,6 @@
     },
     {
       "domain": "9560242",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9560244",
       "sources": [
         "phishtank"
       ]
@@ -560731,12 +559377,6 @@
     },
     {
       "domain": "9560574",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9560584",
       "sources": [
         "phishtank"
       ]
@@ -560857,18 +559497,6 @@
     },
     {
       "domain": "9560873",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9560895",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9560906",
       "sources": [
         "phishtank"
       ]
@@ -561426,12 +560054,6 @@
       ]
     },
     {
-      "domain": "9562336",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9562338",
       "sources": [
         "phishtank"
@@ -561523,12 +560145,6 @@
     },
     {
       "domain": "9562641",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9562642",
       "sources": [
         "phishtank"
       ]
@@ -562086,12 +560702,6 @@
       ]
     },
     {
-      "domain": "9563691",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9563693",
       "sources": [
         "phishtank"
@@ -562314,18 +560924,6 @@
       ]
     },
     {
-      "domain": "9564085",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9564086",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9564102",
       "sources": [
         "phishtank"
@@ -562369,12 +560967,6 @@
     },
     {
       "domain": "9564200",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9564202",
       "sources": [
         "phishtank"
       ]
@@ -562602,12 +561194,6 @@
       ]
     },
     {
-      "domain": "9564768",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9564770",
       "sources": [
         "phishtank"
@@ -562717,12 +561303,6 @@
     },
     {
       "domain": "9564912",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9564916",
       "sources": [
         "phishtank"
       ]
@@ -563172,12 +561752,6 @@
       ]
     },
     {
-      "domain": "9566092",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9566115",
       "sources": [
         "phishtank"
@@ -563274,12 +561848,6 @@
       ]
     },
     {
-      "domain": "9566303",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9566311",
       "sources": [
         "phishtank"
@@ -563316,19 +561884,7 @@
       ]
     },
     {
-      "domain": "9566390",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9566391",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9566418",
       "sources": [
         "phishtank"
       ]
@@ -563407,12 +561963,6 @@
     },
     {
       "domain": "9566502",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9566504",
       "sources": [
         "phishtank"
       ]
@@ -563616,12 +562166,6 @@
       ]
     },
     {
-      "domain": "9566771",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9566778",
       "sources": [
         "phishtank"
@@ -563808,12 +562352,6 @@
       ]
     },
     {
-      "domain": "9566931",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9566939",
       "sources": [
         "phishtank"
@@ -563845,12 +562383,6 @@
     },
     {
       "domain": "9566976",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9566977",
       "sources": [
         "phishtank"
       ]
@@ -564048,12 +562580,6 @@
       ]
     },
     {
-      "domain": "9567439",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9567442",
       "sources": [
         "phishtank"
@@ -564072,19 +562598,7 @@
       ]
     },
     {
-      "domain": "9567503",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9567518",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9567533",
       "sources": [
         "phishtank"
       ]
@@ -564211,12 +562725,6 @@
     },
     {
       "domain": "9567734",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9567792",
       "sources": [
         "phishtank"
       ]
@@ -564474,12 +562982,6 @@
       ]
     },
     {
-      "domain": "9568201",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9568207",
       "sources": [
         "phishtank"
@@ -564499,12 +563001,6 @@
     },
     {
       "domain": "9568223",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9568231",
       "sources": [
         "phishtank"
       ]
@@ -565038,12 +563534,6 @@
       ]
     },
     {
-      "domain": "9569051",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9569056",
       "sources": [
         "phishtank"
@@ -565051,12 +563541,6 @@
     },
     {
       "domain": "9569087",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9569096",
       "sources": [
         "phishtank"
       ]
@@ -565099,12 +563583,6 @@
     },
     {
       "domain": "9569170",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9569175",
       "sources": [
         "phishtank"
       ]
@@ -565206,12 +563684,6 @@
       ]
     },
     {
-      "domain": "9569351",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9569352",
       "sources": [
         "phishtank"
@@ -565267,12 +563739,6 @@
     },
     {
       "domain": "9569450",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9569452",
       "sources": [
         "phishtank"
       ]
@@ -565422,12 +563888,6 @@
       ]
     },
     {
-      "domain": "9569598",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9569599",
       "sources": [
         "phishtank"
@@ -565566,12 +564026,6 @@
       ]
     },
     {
-      "domain": "9569770",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9569797",
       "sources": [
         "phishtank"
@@ -565693,12 +564147,6 @@
     },
     {
       "domain": "9569926",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9569941",
       "sources": [
         "phishtank"
       ]
@@ -565842,12 +564290,6 @@
       ]
     },
     {
-      "domain": "9570202",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9570211",
       "sources": [
         "phishtank"
@@ -565957,12 +564399,6 @@
     },
     {
       "domain": "9570345",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9570351",
       "sources": [
         "phishtank"
       ]
@@ -566436,12 +564872,6 @@
       ]
     },
     {
-      "domain": "9570798",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9570801",
       "sources": [
         "phishtank"
@@ -566449,12 +564879,6 @@
     },
     {
       "domain": "9570809",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9570827",
       "sources": [
         "phishtank"
       ]
@@ -566497,12 +564921,6 @@
     },
     {
       "domain": "9570876",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9570902",
       "sources": [
         "phishtank"
       ]
@@ -566581,12 +564999,6 @@
     },
     {
       "domain": "9571103",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9571119",
       "sources": [
         "phishtank"
       ]
@@ -566790,12 +565202,6 @@
       ]
     },
     {
-      "domain": "9571380",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9571382",
       "sources": [
         "phishtank"
@@ -566875,12 +565281,6 @@
     },
     {
       "domain": "9571504",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9571537",
       "sources": [
         "phishtank"
       ]
@@ -567054,12 +565454,6 @@
       ]
     },
     {
-      "domain": "9571757",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9571758",
       "sources": [
         "phishtank"
@@ -567073,12 +565467,6 @@
     },
     {
       "domain": "9571761",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9571768",
       "sources": [
         "phishtank"
       ]
@@ -567103,12 +565491,6 @@
     },
     {
       "domain": "9571777",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9571778",
       "sources": [
         "phishtank"
       ]
@@ -567192,12 +565574,6 @@
       ]
     },
     {
-      "domain": "9571891",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9571905",
       "sources": [
         "phishtank"
@@ -567229,12 +565605,6 @@
     },
     {
       "domain": "9571927",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9571930",
       "sources": [
         "phishtank"
       ]
@@ -567307,12 +565677,6 @@
     },
     {
       "domain": "9571976",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9571977",
       "sources": [
         "phishtank"
       ]
@@ -567444,12 +565808,6 @@
       ]
     },
     {
-      "domain": "9572055",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9572057",
       "sources": [
         "phishtank"
@@ -567487,12 +565845,6 @@
     },
     {
       "domain": "9572155",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9572184",
       "sources": [
         "phishtank"
       ]
@@ -567768,12 +566120,6 @@
       ]
     },
     {
-      "domain": "9572571",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9572573",
       "sources": [
         "phishtank"
@@ -567846,12 +566192,6 @@
       ]
     },
     {
-      "domain": "9572632",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9572633",
       "sources": [
         "phishtank"
@@ -567900,12 +566240,6 @@
       ]
     },
     {
-      "domain": "9572682",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9572683",
       "sources": [
         "phishtank"
@@ -567925,12 +566259,6 @@
     },
     {
       "domain": "9572694",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9572705",
       "sources": [
         "phishtank"
       ]
@@ -568428,12 +566756,6 @@
       ]
     },
     {
-      "domain": "9573154",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9573155",
       "sources": [
         "phishtank"
@@ -568459,12 +566781,6 @@
     },
     {
       "domain": "9573170",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9573176",
       "sources": [
         "phishtank"
       ]
@@ -568584,12 +566900,6 @@
       ]
     },
     {
-      "domain": "9573271",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9573273",
       "sources": [
         "phishtank"
@@ -568686,12 +566996,6 @@
       ]
     },
     {
-      "domain": "9573439",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9573457",
       "sources": [
         "phishtank"
@@ -568699,12 +567003,6 @@
     },
     {
       "domain": "9573461",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9573462",
       "sources": [
         "phishtank"
       ]
@@ -568789,12 +567087,6 @@
     },
     {
       "domain": "9573535",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9573539",
       "sources": [
         "phishtank"
       ]
@@ -569004,12 +567296,6 @@
       ]
     },
     {
-      "domain": "9573826",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9573827",
       "sources": [
         "phishtank"
@@ -569119,12 +567405,6 @@
     },
     {
       "domain": "9573884",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9573887",
       "sources": [
         "phishtank"
       ]
@@ -569244,12 +567524,6 @@
       ]
     },
     {
-      "domain": "9573983",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9573988",
       "sources": [
         "phishtank"
@@ -569281,12 +567555,6 @@
     },
     {
       "domain": "9574003",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9574026",
       "sources": [
         "phishtank"
       ]
@@ -569334,19 +567602,7 @@
       ]
     },
     {
-      "domain": "9574045",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9574047",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9574066",
       "sources": [
         "phishtank"
       ]
@@ -569406,12 +567662,6 @@
       ]
     },
     {
-      "domain": "9574143",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9574155",
       "sources": [
         "phishtank"
@@ -569425,12 +567675,6 @@
     },
     {
       "domain": "9574162",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9574164",
       "sources": [
         "phishtank"
       ]
@@ -569580,12 +567824,6 @@
       ]
     },
     {
-      "domain": "9574297",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9574307",
       "sources": [
         "phishtank"
@@ -569641,12 +567879,6 @@
     },
     {
       "domain": "9574354",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9574356",
       "sources": [
         "phishtank"
       ]
@@ -569923,12 +568155,6 @@
     },
     {
       "domain": "9574640",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9574647",
       "sources": [
         "phishtank"
       ]
@@ -570384,12 +568610,6 @@
       ]
     },
     {
-      "domain": "9575118",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9575119",
       "sources": [
         "phishtank"
@@ -570529,12 +568749,6 @@
     },
     {
       "domain": "9575379",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9575384",
       "sources": [
         "phishtank"
       ]
@@ -570696,12 +568910,6 @@
       ]
     },
     {
-      "domain": "9575604",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9575642",
       "sources": [
         "phishtank"
@@ -570715,12 +568923,6 @@
     },
     {
       "domain": "9575656",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9575668",
       "sources": [
         "phishtank"
       ]
@@ -571464,12 +569666,6 @@
       ]
     },
     {
-      "domain": "9576537",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9576548",
       "sources": [
         "phishtank"
@@ -571501,12 +569697,6 @@
     },
     {
       "domain": "9576559",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9576562",
       "sources": [
         "phishtank"
       ]
@@ -571591,12 +569781,6 @@
     },
     {
       "domain": "9576604",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9576611",
       "sources": [
         "phishtank"
       ]
@@ -571860,12 +570044,6 @@
       ]
     },
     {
-      "domain": "9576830",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9576834",
       "sources": [
         "phishtank"
@@ -571909,12 +570087,6 @@
     },
     {
       "domain": "9576890",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9576901",
       "sources": [
         "phishtank"
       ]
@@ -572022,19 +570194,7 @@
       ]
     },
     {
-      "domain": "9577044",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9577045",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9577053",
       "sources": [
         "phishtank"
       ]
@@ -572059,12 +570219,6 @@
     },
     {
       "domain": "9577060",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9577068",
       "sources": [
         "phishtank"
       ]
@@ -572214,12 +570368,6 @@
       ]
     },
     {
-      "domain": "9577224",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9577227",
       "sources": [
         "phishtank"
@@ -572316,31 +570464,13 @@
       ]
     },
     {
-      "domain": "9577331",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9577338",
       "sources": [
         "phishtank"
       ]
     },
     {
-      "domain": "9577374",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9577376",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9577379",
       "sources": [
         "phishtank"
       ]
@@ -572353,12 +570483,6 @@
     },
     {
       "domain": "9577398",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9577402",
       "sources": [
         "phishtank"
       ]
@@ -572886,12 +571010,6 @@
       ]
     },
     {
-      "domain": "9577967",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9577977",
       "sources": [
         "phishtank"
@@ -573090,12 +571208,6 @@
       ]
     },
     {
-      "domain": "9578233",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9578238",
       "sources": [
         "phishtank"
@@ -573187,12 +571299,6 @@
     },
     {
       "domain": "9578263",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9578264",
       "sources": [
         "phishtank"
       ]
@@ -573294,12 +571400,6 @@
       ]
     },
     {
-      "domain": "9578311",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9578314",
       "sources": [
         "phishtank"
@@ -573379,12 +571479,6 @@
     },
     {
       "domain": "9578392",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9578395",
       "sources": [
         "phishtank"
       ]
@@ -573480,12 +571574,6 @@
       ]
     },
     {
-      "domain": "9578440",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9578442",
       "sources": [
         "phishtank"
@@ -573510,12 +571598,6 @@
       ]
     },
     {
-      "domain": "9578454",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9578455",
       "sources": [
         "phishtank"
@@ -573523,12 +571605,6 @@
     },
     {
       "domain": "9578461",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9578462",
       "sources": [
         "phishtank"
       ]
@@ -573661,12 +571737,6 @@
     },
     {
       "domain": "9578590",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9578595",
       "sources": [
         "phishtank"
       ]
@@ -573822,12 +571892,6 @@
       ]
     },
     {
-      "domain": "9578698",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9578699",
       "sources": [
         "phishtank"
@@ -573943,12 +572007,6 @@
     },
     {
       "domain": "9578778",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9578807",
       "sources": [
         "phishtank"
       ]
@@ -574368,12 +572426,6 @@
       ]
     },
     {
-      "domain": "9579236",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9579238",
       "sources": [
         "phishtank"
@@ -574447,12 +572499,6 @@
     },
     {
       "domain": "9579282",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9579283",
       "sources": [
         "phishtank"
       ]
@@ -574674,12 +572720,6 @@
       ]
     },
     {
-      "domain": "9579440",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9579443",
       "sources": [
         "phishtank"
@@ -574812,12 +572852,6 @@
       ]
     },
     {
-      "domain": "9579648",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9579649",
       "sources": [
         "phishtank"
@@ -574908,12 +572942,6 @@
       ]
     },
     {
-      "domain": "9579700",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9579717",
       "sources": [
         "phishtank"
@@ -574951,12 +572979,6 @@
     },
     {
       "domain": "9579753",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9579754",
       "sources": [
         "phishtank"
       ]
@@ -575130,12 +573152,6 @@
       ]
     },
     {
-      "domain": "9579821",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9579822",
       "sources": [
         "phishtank"
@@ -575173,12 +573189,6 @@
     },
     {
       "domain": "9579868",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9579874",
       "sources": [
         "phishtank"
       ]
@@ -575238,12 +573248,6 @@
       ]
     },
     {
-      "domain": "9579920",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9579921",
       "sources": [
         "phishtank"
@@ -575280,12 +573284,6 @@
       ]
     },
     {
-      "domain": "9579950",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9579960",
       "sources": [
         "phishtank"
@@ -575293,12 +573291,6 @@
     },
     {
       "domain": "9579961",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9579962",
       "sources": [
         "phishtank"
       ]
@@ -575341,12 +573333,6 @@
     },
     {
       "domain": "9580038",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9580039",
       "sources": [
         "phishtank"
       ]
@@ -575538,12 +573524,6 @@
       ]
     },
     {
-      "domain": "9580160",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9580161",
       "sources": [
         "phishtank"
@@ -575593,12 +573573,6 @@
     },
     {
       "domain": "9580185",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9580193",
       "sources": [
         "phishtank"
       ]
@@ -575671,12 +573645,6 @@
     },
     {
       "domain": "9580263",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9580281",
       "sources": [
         "phishtank"
       ]
@@ -575868,12 +573836,6 @@
       ]
     },
     {
-      "domain": "9580352",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9580353",
       "sources": [
         "phishtank"
@@ -575995,12 +573957,6 @@
     },
     {
       "domain": "9580401",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9580402",
       "sources": [
         "phishtank"
       ]
@@ -576313,12 +574269,6 @@
     },
     {
       "domain": "9580765",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9580766",
       "sources": [
         "phishtank"
       ]
@@ -576768,12 +574718,6 @@
       ]
     },
     {
-      "domain": "9581084",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9581092",
       "sources": [
         "phishtank"
@@ -576918,12 +574862,6 @@
       ]
     },
     {
-      "domain": "9581229",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9581230",
       "sources": [
         "phishtank"
@@ -577044,12 +574982,6 @@
       ]
     },
     {
-      "domain": "9581328",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9581329",
       "sources": [
         "phishtank"
@@ -577153,12 +575085,6 @@
     },
     {
       "domain": "9581447",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9581448",
       "sources": [
         "phishtank"
       ]
@@ -577518,12 +575444,6 @@
       ]
     },
     {
-      "domain": "9581592",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9581593",
       "sources": [
         "phishtank"
@@ -577656,12 +575576,6 @@
       ]
     },
     {
-      "domain": "9581661",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9581662",
       "sources": [
         "phishtank"
@@ -577693,12 +575607,6 @@
     },
     {
       "domain": "9581677",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9581683",
       "sources": [
         "phishtank"
       ]
@@ -577800,12 +575708,6 @@
       ]
     },
     {
-      "domain": "9581783",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9581784",
       "sources": [
         "phishtank"
@@ -577872,12 +575774,6 @@
       ]
     },
     {
-      "domain": "9581808",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9581810",
       "sources": [
         "phishtank"
@@ -577885,12 +575781,6 @@
     },
     {
       "domain": "9581813",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9581818",
       "sources": [
         "phishtank"
       ]
@@ -578136,12 +576026,6 @@
       ]
     },
     {
-      "domain": "9581967",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9581969",
       "sources": [
         "phishtank"
@@ -578209,12 +576093,6 @@
     },
     {
       "domain": "9582010",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9582011",
       "sources": [
         "phishtank"
       ]
@@ -578346,12 +576224,6 @@
       ]
     },
     {
-      "domain": "9582066",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "9582067",
       "sources": [
         "phishtank"
@@ -578383,18 +576255,6 @@
     },
     {
       "domain": "9582072",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9582073",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9582074",
       "sources": [
         "phishtank"
       ]
@@ -578449,12 +576309,6 @@
     },
     {
       "domain": "9582084",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "9582085",
       "sources": [
         "phishtank"
       ]
@@ -578748,7 +576602,547 @@
       ]
     },
     {
-      "domain": "9582238",
+      "domain": "9582253",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582254",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582271",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582272",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582275",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582280",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582281",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582284",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582285",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582290",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582291",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582318",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582319",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582328",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582329",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582330",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582336",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582337",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582338",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582339",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582342",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582344",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582345",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582346",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582347",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582348",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582353",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582358",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582363",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582364",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582365",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582369",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582370",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582371",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582386",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582387",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582388",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582395",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582398",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582400",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582402",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582404",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582409",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582410",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582419",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582420",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582422",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582423",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582449",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582457",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582465",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582468",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582473",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582488",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582490",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582491",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582501",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582502",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582504",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582535",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582548",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582549",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582550",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582551",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582552",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582557",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582562",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582563",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582566",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582571",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582572",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582576",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582580",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582583",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582584",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582585",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582591",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582592",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582594",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582595",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582596",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582597",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582603",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582609",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582610",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582612",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582631",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582637",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582641",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582649",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "9582663",
       "sources": [
         "phishtank"
       ]
@@ -578841,13 +577235,6 @@
     },
     {
       "domain": "9h3evw7i1f6d-pages-dev.translate.goog",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "9tz631ay0bju.s3.eu-west-1.amazonaws.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -579079,13 +577466,6 @@
     },
     {
       "domain": "aatnmai.weebly.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "aazeoecieesc.flazio.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -579412,13 +577792,6 @@
       ]
     },
     {
-      "domain": "acces-espace-revalidation-service.bolt.host",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "acces-sante-vitale.com",
       "sources": [
         "phishtank",
@@ -579566,13 +577939,6 @@
     },
     {
       "domain": "account-access-view.web.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "account-att-com-0.webflow.io",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -579767,20 +578133,6 @@
     },
     {
       "domain": "acesso-juridico.site",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "acesso.bradescoempresas.click",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "acesso.chatpj-juridico.digital",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -580066,13 +578418,6 @@
     },
     {
       "domain": "activation-2d.web.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "activatu.diciembremprendedor.click",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -580478,6 +578823,14 @@
       "domain": "adobe",
       "sources": [
         "phishtank"
+      ]
+    },
+    {
+      "domain": "adobevariesfilepreviewfromteam.s3.us-central-1.ionoscloud.com",
+      "sources": [
+        "openphish",
+        "phishtank",
+        "phishing_army"
       ]
     },
     {
@@ -581576,13 +579929,6 @@
       ]
     },
     {
-      "domain": "allegro-lokalnie.free-switch.cfd",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegro-lokalnie.g02.click",
       "sources": [
         "phishtank",
@@ -581631,13 +579977,6 @@
       ]
     },
     {
-      "domain": "allegro-lokalnie.nebulaoffers.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegro-lokalnie.neverrod.cfd",
       "sources": [
         "phishtank",
@@ -581666,21 +580005,7 @@
       ]
     },
     {
-      "domain": "allegro-lokalnie.pl-3789273.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegro-lokalnie.pl-4271598.cfd",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegro-lokalnie.pl-4271598.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -581771,7 +580096,7 @@
       ]
     },
     {
-      "domain": "allegro-lokalnie.with-67.cfd",
+      "domain": "allegro-lokalnie.sylwester-2026-89953.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -581882,6 +580207,13 @@
       ]
     },
     {
+      "domain": "allegro.23923f023-f291.click",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "allegro.24h0ferttaa-cc.top",
       "sources": [
         "phishtank",
@@ -581897,13 +580229,6 @@
     },
     {
       "domain": "allegro.3029310foi.surf",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegro.302lrf9rezerwacja.top",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -582323,13 +580648,6 @@
       ]
     },
     {
-      "domain": "allegro.e-zakup24.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegro.epicpig.sbs",
       "sources": [
         "phishtank",
@@ -582387,13 +580705,6 @@
     },
     {
       "domain": "allegro.glory-sun.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegro.goldonyx.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -582939,14 +581250,14 @@
       ]
     },
     {
-      "domain": "allegro.pi-7571125.lat",
+      "domain": "allegro.pgpo4o59230.casa",
       "sources": [
         "phishtank",
         "phishing_army"
       ]
     },
     {
-      "domain": "allegro.pi-75721.click",
+      "domain": "allegro.pi-7571125.lat",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -583219,13 +581530,6 @@
       ]
     },
     {
-      "domain": "allegro.pl-paymentdigitalbuy8496.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegro.pl-playstation-5-slim-naped.cfd",
       "sources": [
         "phishtank",
@@ -583233,21 +581537,7 @@
       ]
     },
     {
-      "domain": "allegro.pl-smart12476234.lol",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegro.pl-team.top",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegro.pl-twojaoferta5321313312.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -583597,7 +581887,21 @@
       ]
     },
     {
+      "domain": "allegro.sylwester-2026-89953.sbs",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "allegro.techcatch.cfd",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "allegro.thatindexblack83.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -583912,13 +582216,6 @@
       ]
     },
     {
-      "domain": "allegrolokalne.340239g348.shop",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalne.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz",
       "sources": [
         "phishtank",
@@ -583953,13 +582250,6 @@
       ]
     },
     {
-      "domain": "allegrolokalne.extrasuperb.cfd",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalne.f467fd6147dae91ca3e438c1286556a0.xyz",
       "sources": [
         "phishtank",
@@ -583988,21 +582278,7 @@
       ]
     },
     {
-      "domain": "allegrolokalne.justfur.cfd",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalne.order38131.shop",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegrolokalne.pl-ogloszenie-prywatne748362548.click",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -584100,6 +582376,13 @@
       ]
     },
     {
+      "domain": "allegrolokalnie.265541sj.top",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "allegrolokalnie.266541zr.top",
       "sources": [
         "phishtank",
@@ -584177,13 +582460,6 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.5909f2s8rezerwacja.top",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalnie.612736.cc",
       "sources": [
         "phishtank",
@@ -584199,6 +582475,13 @@
     },
     {
       "domain": "allegrolokalnie.632656fa.top",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "allegrolokalnie.6542367.lol",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -584227,6 +582510,13 @@
     },
     {
       "domain": "allegrolokalnie.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "allegrolokalnie.7465735.lat",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -584318,13 +582608,6 @@
     },
     {
       "domain": "allegrolokalnie.8905435.lol",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegrolokalnie.8f5rezerwacjai4vb.asia",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -584436,13 +582719,6 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.aukcja122.shop",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalnie.aukcja316.shop",
       "sources": [
         "phishtank",
@@ -584458,6 +582734,13 @@
     },
     {
       "domain": "allegrolokalnie.b892.lat",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "allegrolokalnie.bazarowo-93.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -584576,13 +582859,6 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.dk-oferta9157.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalnie.dk-offert345676.sbs",
       "sources": [
         "phishtank",
@@ -584653,13 +582929,6 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.f492b3607ab6314f11cf982dc60019d0.xyz",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalnie.fdgdg.sbs",
       "sources": [
         "phishtank",
@@ -584703,13 +582972,6 @@
     },
     {
       "domain": "allegrolokalnie.giant-karma.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegrolokalnie.goldonyx.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -584856,6 +583118,13 @@
       ]
     },
     {
+      "domain": "allegrolokalnie.jsxak.sbs",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "allegrolokalnie.justfur.cfd",
       "sources": [
         "phishtank",
@@ -584892,13 +583161,6 @@
     },
     {
       "domain": "allegrolokalnie.kup271.click",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegrolokalnie.kupteeraz.shop",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -585031,13 +583293,6 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.nr-32s93n422.click",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalnie.nr-398298sn3.lat",
       "sources": [
         "phishtank",
@@ -585053,13 +583308,6 @@
     },
     {
       "domain": "allegrolokalnie.nr2983sn23.lat",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegrolokalnie.o09322.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -585143,13 +583391,6 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.o90390393.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalnie.o9043442.sbs",
       "sources": [
         "phishtank",
@@ -585192,13 +583433,6 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.ofaie43546.cfd",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalnie.ofartaa-944312.top",
       "sources": [
         "phishtank",
@@ -585207,6 +583441,13 @@
     },
     {
       "domain": "allegrolokalnie.ofe.lol",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "allegrolokalnie.ofe7sta1244.shop",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -585269,13 +583510,6 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.oferta-2837.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalnie.oferta-33742115.cfd",
       "sources": [
         "phishtank",
@@ -585284,13 +583518,6 @@
     },
     {
       "domain": "allegrolokalnie.oferta-3825.cfd",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegrolokalnie.oferta-3827.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -585402,13 +583629,6 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.oferta4825.cfd",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalnie.oferta51952852914525.cfd",
       "sources": [
         "phishtank",
@@ -585479,7 +583699,7 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.oferta9302612387.cfd",
+      "domain": "allegrolokalnie.oferta98124124.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -585634,6 +583854,20 @@
     },
     {
       "domain": "allegrolokalnie.p13972.top",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "allegrolokalnie.p1bf5rezerwacjai89.shop",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "allegrolokalnie.p1bf95rzerwacjai9.shop",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -585795,6 +584029,13 @@
     },
     {
       "domain": "allegrolokalnie.pl-3942.lat",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "allegrolokalnie.pl-4396287627.cfd",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -586067,6 +584308,13 @@
       ]
     },
     {
+      "domain": "allegrolokalnie.pl-oferta123068202.icu",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "allegrolokalnie.pl-oferta1962365.cfd",
       "sources": [
         "phishtank",
@@ -586082,13 +584330,6 @@
     },
     {
       "domain": "allegrolokalnie.pl-oferta572838.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegrolokalnie.pl-oferta573938.lol",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -586165,13 +584406,6 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.pl-oferta84df858hf4d.click",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "allegrolokalnie.pl-oferta892190.sbs",
       "sources": [
         "phishtank",
@@ -586179,14 +584413,14 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.pl-oferta9182204.icu",
+      "domain": "allegrolokalnie.pl-oferta918962.icu",
       "sources": [
         "phishtank",
         "phishing_army"
       ]
     },
     {
-      "domain": "allegrolokalnie.pl-oferta918962.icu",
+      "domain": "allegrolokalnie.pl-oferta9230633.icu",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -586236,20 +584470,6 @@
     },
     {
       "domain": "allegrolokalnie.pl-ogloszenie281097825.cfd",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegrolokalnie.pl-ogloszenie30293056.top",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegrolokalnie.pl-ogloszenie4289399127.cyou",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -586306,13 +584526,6 @@
     },
     {
       "domain": "allegrolokalnie.pl-playstation-5-1tb-z-padem.cfd",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegrolokalnie.pl-pr0dutky8178361833.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -586417,6 +584630,13 @@
       ]
     },
     {
+      "domain": "allegrolokalnie.pl2726.cfd",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "allegrolokalnie.pl2vk6ntmq.icu",
       "sources": [
         "phishtank",
@@ -586446,13 +584666,6 @@
     },
     {
       "domain": "allegrolokalnie.pl5316784.pl",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "allegrolokalnie.pl88334.top",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -586558,6 +584771,13 @@
     },
     {
       "domain": "allegrolokalnie.publishoffer.cfd",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "allegrolokalnie.pv-oferta312da.cfd",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -586753,6 +584973,19 @@
       ]
     },
     {
+      "domain": "allegrolokalnie.sylwester-2026-89953.sbs",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "allegrolokalnie.thatindexblack83.sbs",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
       "domain": "allegrolokalnie.tigerswift.sbs",
       "sources": [
         "phishtank",
@@ -586775,6 +585008,13 @@
     },
     {
       "domain": "allegrolokalnie.transakcja-eu-901329.sbs",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "allegrolokalnie.transakcja0295827633.cfd",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -586810,6 +585050,13 @@
     },
     {
       "domain": "allegrolokalnie.uawdu.sbs",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "allegrolokalnie.unionforever.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -586886,7 +585133,7 @@
       ]
     },
     {
-      "domain": "allegrolokalnie.zimowa-29043.sbs",
+      "domain": "allegrolokalnie.zakupy.click",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -587938,6 +586185,7 @@
     {
       "domain": "app-facebook.vercel.app",
       "sources": [
+        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -588046,13 +586294,6 @@
       ]
     },
     {
-      "domain": "app.bonusclientepremiado.pro",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "app.box.com",
       "sources": [
         "phishtank"
@@ -588062,13 +586303,6 @@
       "domain": "app.cgd.pt",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "app.chatpresente.click",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -588202,13 +586436,6 @@
     },
     {
       "domain": "app.melhorcliente.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "app.melhorcliente.site",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -588444,13 +586671,6 @@
       "domain": "appmonkeys.onelink.me",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "appnetempresasdigital.online",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -588704,13 +586924,6 @@
     },
     {
       "domain": "aramex.qi-track-au.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "aramex.qy-track-au.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -589120,13 +587333,6 @@
       ]
     },
     {
-      "domain": "assessmentdoctor.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "assessoriadeempres.wixsite.com",
       "sources": [
         "phishtank",
@@ -589141,13 +587347,6 @@
     },
     {
       "domain": "assets.devdesenvolvimento.com.br",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "assistenciapjempresas.digital",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -589643,7 +587842,6 @@
     {
       "domain": "att-currently-03-21-2025.weeblysite.com",
       "sources": [
-        "openphish",
         "phishtank"
       ]
     },
@@ -589710,7 +587908,6 @@
     {
       "domain": "att-new-verslon-2025-1057qh7qe6t97.weeblysite.com",
       "sources": [
-        "openphish",
         "phishtank"
       ]
     },
@@ -590033,13 +588230,6 @@
       ]
     },
     {
-      "domain": "atualizesuaempresacaixa.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "atuokwxfm.firebaseapp.com",
       "sources": [
         "phishtank",
@@ -590083,13 +588273,6 @@
     },
     {
       "domain": "aucrumecygue.web.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "audfs.webflow.io",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -590817,6 +589000,12 @@
       ]
     },
     {
+      "domain": "b24-1xe9wj.bitrix24.site",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
       "domain": "b24-2qgg7d.bitrix24.site",
       "sources": [
         "phishtank"
@@ -591001,13 +589190,6 @@
       ]
     },
     {
-      "domain": "bafkreiat2ce2y2rjxsezavcicrqqrlyube3is3zbbkt2gsdv5noaujnt3u.ipfs.dweb.link",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "bafkreib2ofz55l4gjzluimk6wkhcxlj2avfmbmkjlsp442cnzirap3ckjy.ipfs.inbrowser.link",
       "sources": [
         "phishtank",
@@ -591051,13 +589233,6 @@
     },
     {
       "domain": "bafkreiczrmvy55blrvmwqyip2x4fzw5w4734lubjux2hwj6p4liush35su.ipfs.dweb.link",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "bafkreidd7oopsftop6ryfffvda5is4jcdppj524225nunmpncbaliieury.ipfs.dweb.link",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -591121,13 +589296,6 @@
     },
     {
       "domain": "bafkreigkglqfircraykmv32voqesu7ewyaqtzukdsyrxezu7xtwt2zqzsm.ipfs.dweb.link",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "bafkreiglx3hlsvrx3s2ft6h5dye3knmlxecwwvvuayp2tas4didyij7jna.ipfs.dweb.link",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -591261,6 +589429,13 @@
       "domain": "bancaonlinebac.webcindario.com",
       "sources": [
         "phishtank"
+      ]
+    },
+    {
+      "domain": "bancaporinternetbbmx.digital",
+      "sources": [
+        "phishtank",
+        "phishing_army"
       ]
     },
     {
@@ -591419,7 +589594,6 @@
     {
       "domain": "bank-of-americaac.vercel.app",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -591656,6 +589830,13 @@
       ]
     },
     {
+      "domain": "bci-cl.vercel.app",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "bciserv-90d7c.firebaseapp.com",
       "sources": [
         "phishtank",
@@ -591674,6 +589855,12 @@
       "sources": [
         "phishtank",
         "phishing_army"
+      ]
+    },
+    {
+      "domain": "bcnsolctdes2026-ve.vercel.app",
+      "sources": [
+        "phishtank"
       ]
     },
     {
@@ -592038,6 +590225,13 @@
     },
     {
       "domain": "besanprof.weebly.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "best-change.net",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -592560,6 +590754,13 @@
       ]
     },
     {
+      "domain": "billantic.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "billing-status-check.web.app",
       "sources": [
         "phishtank",
@@ -592743,13 +590944,6 @@
       "domain": "bityl.co",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "biznes-ipko-pl.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -592967,6 +591161,18 @@
       ]
     },
     {
+      "domain": "bnc2026apkbeneficts.zya.me",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "bncapp2026.vercel.app",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
       "domain": "bncclientes.onlinebncliente.workers.dev",
       "sources": [
         "phishtank",
@@ -592991,6 +591197,12 @@
       "sources": [
         "phishtank",
         "phishing_army"
+      ]
+    },
+    {
+      "domain": "bncpersonas.vercel.app",
+      "sources": [
+        "phishtank"
       ]
     },
     {
@@ -593073,6 +591285,14 @@
     {
       "domain": "bnetuoklnh.web.app",
       "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "bnionligestibn.onligesbncgesti.workers.dev",
+      "sources": [
+        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -593467,6 +591687,7 @@
     {
       "domain": "boost-coinbase-verify.web.app",
       "sources": [
+        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -593490,12 +591711,6 @@
       "sources": [
         "phishtank",
         "phishing_army"
-      ]
-    },
-    {
-      "domain": "borris9999.m-pages.com",
-      "sources": [
-        "phishtank"
       ]
     },
     {
@@ -593804,13 +592019,6 @@
       ]
     },
     {
-      "domain": "bradenstoke.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "bradesco",
       "sources": [
         "phishtank"
@@ -593818,13 +592026,6 @@
     },
     {
       "domain": "bradesco-app-redesign.vercel.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "bradesco-veloe.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -593859,13 +592060,6 @@
       ]
     },
     {
-      "domain": "bradesco.atualizacaofisica.online",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "bradesco.atualizacaonetempresarial.app",
       "sources": [
         "phishtank",
@@ -593874,13 +592068,6 @@
     },
     {
       "domain": "bradesco.atualizacaopjcliente.pro",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "bradesco.atualizaclienteempresa.click",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -594160,13 +592347,6 @@
       ]
     },
     {
-      "domain": "bradesco.protecaoempresa.pro",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "bradesco.recadastramento.site",
       "sources": [
         "phishtank",
@@ -594315,13 +592495,6 @@
     },
     {
       "domain": "bradesco.validandoapp.digital",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "bradescocartoes.suportedigital.workers.dev",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -594764,12 +592937,6 @@
       ]
     },
     {
-      "domain": "brt-aid.eu.cc",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "brt-ain.eu.cc",
       "sources": [
         "phishtank"
@@ -594968,6 +593135,12 @@
       ]
     },
     {
+      "domain": "brt-bxa.eu.cc",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
       "domain": "brt-cea.eu.cc",
       "sources": [
         "phishtank"
@@ -594975,12 +593148,6 @@
     },
     {
       "domain": "brt-cez.eu.cc",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "brt-cie.eu.cc",
       "sources": [
         "phishtank"
       ]
@@ -595017,6 +593184,12 @@
     },
     {
       "domain": "brt-cxz.eu.cc",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "brt-doa.eu.cc",
       "sources": [
         "phishtank"
       ]
@@ -595113,12 +593286,6 @@
     },
     {
       "domain": "brt-etz.eu.cc",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "brt-evt.eu.cc",
       "sources": [
         "phishtank"
       ]
@@ -595233,12 +593400,6 @@
       ]
     },
     {
-      "domain": "brt-nci.eu.cc",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "brt-nct.eu.cc",
       "sources": [
         "phishtank"
@@ -595336,12 +593497,6 @@
     },
     {
       "domain": "brt-rct.eu.cc",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "brt-rue.eu.cc",
       "sources": [
         "phishtank"
       ]
@@ -595449,12 +593604,6 @@
       ]
     },
     {
-      "domain": "brt-saw.eu.cc",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "brt-sen.eu.cc",
       "sources": [
         "phishtank"
@@ -595551,18 +593700,6 @@
       ]
     },
     {
-      "domain": "brt-tax.eu.cc",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "brt-tma.eu.cc",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "brt-tmc.eu.cc",
       "sources": [
         "phishtank"
@@ -595629,12 +593766,6 @@
       ]
     },
     {
-      "domain": "brt-trm.eu.cc",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "brt-trn.eu.cc",
       "sources": [
         "phishtank"
@@ -595690,12 +593821,6 @@
     },
     {
       "domain": "brt-tvc.eu.cc",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "brt-tve.eu.cc",
       "sources": [
         "phishtank"
       ]
@@ -595827,7 +593952,7 @@
       ]
     },
     {
-      "domain": "brt-uc.eu.cc",
+      "domain": "brt-una.eu.cc",
       "sources": [
         "phishtank"
       ]
@@ -595907,12 +594032,6 @@
     },
     {
       "domain": "brt-zsr.eu.cc",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "brt-zsu.eu.cc",
       "sources": [
         "phishtank"
       ]
@@ -596059,6 +594178,12 @@
       "sources": [
         "phishtank",
         "phishing_army"
+      ]
+    },
+    {
+      "domain": "bt-100031.weeblysite.com",
+      "sources": [
+        "phishtank"
       ]
     },
     {
@@ -596393,12 +594518,6 @@
     },
     {
       "domain": "btinterrrnet.plutio.com",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
-      "domain": "btmail0.komi.io",
       "sources": [
         "phishtank"
       ]
@@ -599408,13 +597527,6 @@
       ]
     },
     {
-      "domain": "charge-backs-support.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "charity-suite-uk1.firebaseapp.com",
       "sources": [
         "phishtank",
@@ -600386,7 +598498,6 @@
     {
       "domain": "clck.ru",
       "sources": [
-        "openphish",
         "phishtank"
       ]
     },
@@ -600714,13 +598825,6 @@
       ]
     },
     {
-      "domain": "clovegallery.live",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "clozer.io",
       "sources": [
         "phishtank",
@@ -600811,13 +598915,6 @@
     },
     {
       "domain": "cmllog.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "cmomssc.co",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -601027,6 +599124,7 @@
     {
       "domain": "coinbase-connetct.vercel.app",
       "sources": [
+        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -601224,13 +599322,6 @@
     },
     {
       "domain": "comcast2.vercel.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "comcastupdate1b.weebly.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -603141,7 +601232,6 @@
     {
       "domain": "crsorgm.buzz",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -603836,13 +601926,6 @@
       ]
     },
     {
-      "domain": "d2cr.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "d2t9mg04.na1.hubspotlinksstarter.com",
       "sources": [
         "phishtank"
@@ -604000,7 +602083,6 @@
     {
       "domain": "daftloginauth.com",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -604416,13 +602498,6 @@
       ]
     },
     {
-      "domain": "dbklitservicesupdate.webflow.io",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "dbs-secure.vercel.app",
       "sources": [
         "phishtank",
@@ -604431,6 +602506,12 @@
     },
     {
       "domain": "dbs.applerewardsstore.com",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "dbsbank.gamesmaina.com",
       "sources": [
         "phishtank"
       ]
@@ -604480,7 +602561,6 @@
     {
       "domain": "dd-ang-d-ng-duplicat-5jh7.bolt.host",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -605559,12 +603639,6 @@
       ]
     },
     {
-      "domain": "dg.gangsnet.online",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "dgdgdfkjgdfhgrudgkjdfhgrdgfd-8840.twil.io",
       "sources": [
         "phishtank"
@@ -605661,6 +603735,7 @@
     {
       "domain": "dhl-express-dev.firebaseapp.com",
       "sources": [
+        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -605764,13 +603839,6 @@
     },
     {
       "domain": "did.li",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "didier.jpod5783467.pro",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -606029,13 +604097,6 @@
       "domain": "dkb-sicherheitsabteilung.site44.com",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "dkb-uberprufung.me",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -606594,7 +604655,6 @@
     {
       "domain": "domaine-swiss0808.jimdofree.com",
       "sources": [
-        "openphish",
         "phishtank"
       ]
     },
@@ -606751,13 +604811,6 @@
       ]
     },
     {
-      "domain": "dongwu99.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "donotreplywaaqq.weebly.com",
       "sources": [
         "phishtank",
@@ -606824,6 +604877,13 @@
       ]
     },
     {
+      "domain": "doticwxzv5ea6.cloudfront.net",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "dotnotblock-pfwzl61nwt.edgeone.app",
       "sources": [
         "phishtank",
@@ -606839,13 +604899,6 @@
     },
     {
       "domain": "doufatin.blogspot.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "doutorcolombo.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -607222,13 +605275,6 @@
       "domain": "ds132ryetzuiwhsfdlkhgjfh-xdt18w9s7iyfwsdu5yqksd.teemill.com",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "dsacdea.cc",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -607621,6 +605667,20 @@
     },
     {
       "domain": "e-prime-expiration.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "e-prime-formule.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "e-prime-portail.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -608777,7 +606837,6 @@
     {
       "domain": "ejibaby.cmk.ata.temporary.site",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -609488,6 +607547,13 @@
       ]
     },
     {
+      "domain": "enlinea11.github.io",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "enlivened-hyacinth-048940.framer.app",
       "sources": [
         "phishtank",
@@ -609683,6 +607749,13 @@
     },
     {
       "domain": "epresasintrbmak.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "eprime-assistance-info.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -611106,6 +609179,7 @@
     {
       "domain": "facebookctf.vercel.app",
       "sources": [
+        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -612125,6 +610199,13 @@
     },
     {
       "domain": "finance.needtoday.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "finanzas-propuesta.shop",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -613631,13 +611712,6 @@
       ]
     },
     {
-      "domain": "free-5505069.webadorsite.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "free-5560588.webadorsite.com",
       "sources": [
         "phishtank",
@@ -613903,13 +611977,6 @@
       ]
     },
     {
-      "domain": "fsbohomemarketing.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "fsdsf.w3spaces.com",
       "sources": [
         "phishtank"
@@ -614156,13 +612223,6 @@
     },
     {
       "domain": "fx.sgespacerepo.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "fx8745.craftum.io",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -615133,6 +613193,14 @@
       ]
     },
     {
+      "domain": "ghuriies.weebly.com",
+      "sources": [
+        "openphish",
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "ghytyk7ugyh6ygy6yg.weebly.com",
       "sources": [
         "phishtank",
@@ -615834,12 +613902,6 @@
       ]
     },
     {
-      "domain": "google.lu",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "google.nextstepweb.org",
       "sources": [
         "phishtank",
@@ -616364,13 +614426,6 @@
       ]
     },
     {
-      "domain": "grouptecpro.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "growtopiagamemods.weebly.com",
       "sources": [
         "phishtank",
@@ -616876,6 +614931,22 @@
       "domain": "harper-construcution.myportfolio.com",
       "sources": [
         "phishtank"
+      ]
+    },
+    {
+      "domain": "hasanjamali.ir",
+      "sources": [
+        "openphish",
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "hashycp0.vercel.app",
+      "sources": [
+        "openphish",
+        "phishtank",
+        "phishing_army"
       ]
     },
     {
@@ -618024,13 +616095,6 @@
       ]
     },
     {
-      "domain": "hnruosen.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "hochpotenzielle-aktien.com",
       "sources": [
         "phishtank",
@@ -618212,7 +616276,8 @@
     {
       "domain": "hotlink-claim.vercel.app",
       "sources": [
-        "phishtank"
+        "phishtank",
+        "phishing_army"
       ]
     },
     {
@@ -619696,6 +617761,14 @@
       ]
     },
     {
+      "domain": "immozel.alencrebleue.com",
+      "sources": [
+        "openphish",
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "impactsolutionsecuador.free.nf",
       "sources": [
         "phishtank",
@@ -619840,13 +617913,6 @@
       ]
     },
     {
-      "domain": "indianrecipebook.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "indportedcoud.start.page",
       "sources": [
         "phishtank"
@@ -619854,13 +617920,6 @@
     },
     {
       "domain": "indranideviie.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "indreamtech.github.io",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -620312,8 +618371,9 @@
       ]
     },
     {
-      "domain": "instagram-reset-password.vercel.app",
+      "domain": "instagram-groupe-invite.vercel.app",
       "sources": [
+        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -620697,13 +618757,6 @@
       ]
     },
     {
-      "domain": "ioapps-starts-trecor.wixstudio.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "iokaine-ogoszenie83256736.sbs",
       "sources": [
         "phishtank",
@@ -620828,13 +618881,6 @@
     },
     {
       "domain": "ipko.logowanie.pl.misalpeyzaj.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "ipko.netlify.app",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -620972,7 +619018,6 @@
     {
       "domain": "is.gd",
       "sources": [
-        "openphish",
         "phishtank"
       ]
     },
@@ -621223,7 +619268,6 @@
     {
       "domain": "itauuy.vercel.app",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -622510,13 +620554,6 @@
       ]
     },
     {
-      "domain": "kajsywc.wiki",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "kaka-git-main-sharedocu-statements-projects.vercel.app",
       "sources": [
         "phishtank",
@@ -622782,13 +620819,6 @@
       ]
     },
     {
-      "domain": "keen-sundae-dc947c.netlify.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "keen-viper-0088.typedream.app",
       "sources": [
         "phishtank",
@@ -622797,13 +620827,6 @@
     },
     {
       "domain": "keensalmon.org",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "keepgreentb.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -625502,13 +623525,6 @@
       ]
     },
     {
-      "domain": "linkup.top",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "linkupaffix.pages.dev",
       "sources": [
         "phishtank",
@@ -626240,6 +624256,13 @@
       ]
     },
     {
+      "domain": "login-sapo-pt.weebly.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "login-xfitylogin-xfiity.weebly.com",
       "sources": [
         "phishtank",
@@ -626433,6 +624456,13 @@
       "domain": "loginsupportmeta.start.page",
       "sources": [
         "phishtank"
+      ]
+    },
+    {
+      "domain": "loginwanadoo.weebly.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
       ]
     },
     {
@@ -627311,6 +625341,20 @@
       ]
     },
     {
+      "domain": "mail-sapo-pt.weebly.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "mail-sapo.weebly.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "mail-security-check8877856556.web.app",
       "sources": [
         "phishtank",
@@ -627528,13 +625572,6 @@
       "domain": "mailer_b.godaddysites.com",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "mailerserve-104458.square.site",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -628460,13 +626497,6 @@
       ]
     },
     {
-      "domain": "maxis-ly.biz.id",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "maxis-ly.my.id",
       "sources": [
         "phishtank",
@@ -628628,13 +626658,6 @@
       ]
     },
     {
-      "domain": "maxisay.xyz",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "maxiss.cc",
       "sources": [
         "phishtank",
@@ -628643,13 +626666,6 @@
     },
     {
       "domain": "maxistore.biz.id",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "maxisvips.shop",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -629211,13 +627227,6 @@
       ]
     },
     {
-      "domain": "memo-ibie.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "memonsecurities.com",
       "sources": [
         "phishtank",
@@ -629275,6 +627284,7 @@
     {
       "domain": "meraksoul.com",
       "sources": [
+        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -629363,6 +627373,13 @@
       ]
     },
     {
+      "domain": "mes-recus-prime.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "mesaccesstreaming.com",
       "sources": [
         "phishtank",
@@ -629432,13 +627449,6 @@
     },
     {
       "domain": "mestransport.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "mesventesvinted.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -630266,6 +628276,7 @@
     {
       "domain": "metamask-wallet.vercel.app",
       "sources": [
+        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -631195,6 +629206,13 @@
       ]
     },
     {
+      "domain": "mitickeravzla.lat",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "mitld-brugerld.firebaseapp.com",
       "sources": [
         "phishtank",
@@ -631586,13 +629604,6 @@
       "domain": "mobilebt-demo-accessxx.w3spaces.com",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "mobilebtcomms5232996253588077.weebly.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -632034,6 +630045,13 @@
       ]
     },
     {
+      "domain": "morning-math-2523.dustinbyers85.workers.dev",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "mosnerv.ru",
       "sources": [
         "phishtank",
@@ -632182,13 +630200,6 @@
     },
     {
       "domain": "mrelay-belgique.bolt.host",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "mrelay-modifications.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -633373,13 +631384,6 @@
       ]
     },
     {
-      "domain": "mymandtmanufacturingcobafarmer.weebly.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "mymaxis-q.eu.cc",
       "sources": [
         "phishtank",
@@ -634036,13 +632040,6 @@
       ]
     },
     {
-      "domain": "ne12.atendimentoempresarial.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "ne12empresas-atualizar.digital",
       "sources": [
         "phishtank",
@@ -634229,20 +632226,6 @@
       ]
     },
     {
-      "domain": "netempresapjonline.online",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "netempresarialpj.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "netempresas-atualiza.online",
       "sources": [
         "phishtank",
@@ -634384,6 +632367,7 @@
     {
       "domain": "netflixbymanoj.vercel.app",
       "sources": [
+        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -635509,6 +633493,13 @@
       ]
     },
     {
+      "domain": "numericablefr.weebly.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "nunez.vercel.app",
       "sources": [
         "phishtank",
@@ -636142,7 +634133,8 @@
     {
       "domain": "ojig.eu.cc",
       "sources": [
-        "phishtank"
+        "phishtank",
+        "phishing_army"
       ]
     },
     {
@@ -636355,13 +634347,6 @@
       ]
     },
     {
-      "domain": "olx.ezakupy-24h.cfd",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "olx.kup271.click",
       "sources": [
         "phishtank",
@@ -636398,13 +634383,6 @@
     },
     {
       "domain": "olx.o90320.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "olx.o90390393.sbs",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -636455,7 +634433,6 @@
     {
       "domain": "olx.oferta125.sbs",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -636511,13 +634488,6 @@
     },
     {
       "domain": "olx.pl-oferta-zakupteraz56125.shop",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "olx.pl-oferta748294820.shop",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -636602,20 +634572,6 @@
     },
     {
       "domain": "olx.udawd.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "olx.uppdw.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "olx.usddw.top",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -636787,7 +634743,6 @@
     {
       "domain": "onixone.com.co",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -637279,6 +635234,13 @@
       ]
     },
     {
+      "domain": "orange28.weebly.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "orangebank.mailerpage.io",
       "sources": [
         "phishtank",
@@ -637296,6 +635258,13 @@
       "domain": "orangeeurope89.wixsite.com:443",
       "sources": [
         "phishtank"
+      ]
+    },
+    {
+      "domain": "orangefr2.weebly.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
       ]
     },
     {
@@ -637326,13 +635295,6 @@
     },
     {
       "domain": "orcube-bf0cf.web.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "oreganogranary.live",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -638821,13 +636783,6 @@
       ]
     },
     {
-      "domain": "pemulihanakunn1.netlify.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "pencabcetelem.firebaseapp.com",
       "sources": [
         "phishtank",
@@ -638994,6 +636949,13 @@
     },
     {
       "domain": "petitbateau-eu.shop",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "petite.pl",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -639454,14 +637416,14 @@
       ]
     },
     {
-      "domain": "pl-me-paycore.one",
+      "domain": "pl-poctzasd.weebly.com",
       "sources": [
         "phishtank",
         "phishing_army"
       ]
     },
     {
-      "domain": "pl-poctzasd.weebly.com",
+      "domain": "pl-tracking.dostawa.cc",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -640322,6 +638284,13 @@
       ]
     },
     {
+      "domain": "portaldoclientecartoes26.suportedigital.workers.dev",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "portalempresario.digital",
       "sources": [
         "phishtank",
@@ -640852,13 +638821,6 @@
       ]
     },
     {
-      "domain": "pralinegazebo.live",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "prcjxet.web.app",
       "sources": [
         "phishtank",
@@ -640880,13 +638842,6 @@
     },
     {
       "domain": "preference-centers.web.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "pregnantkha-jp.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -641282,13 +639237,6 @@
     },
     {
       "domain": "production-primclub.best",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "production-primpro.best",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -641734,6 +639682,13 @@
       ]
     },
     {
+      "domain": "pruebas.panacea-icono.org",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "prwtsupportbpfr.firebaseapp.com",
       "sources": [
         "phishtank",
@@ -641805,7 +639760,6 @@
     {
       "domain": "pu2604.craftum.io",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -642092,13 +640046,6 @@
     },
     {
       "domain": "pub-0d275574d47649ed9944322d102ec15d.r2.dev",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "pub-0d2dae33ce214ad48b9649f78dc919e5.r2.dev",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -645773,13 +643720,6 @@
       ]
     },
     {
-      "domain": "pub-ac2492e7d4454a408a96a3152f656607.r2.dev",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "pub-ac5df07ae088404c91475727fad7a254.r2.dev",
       "sources": [
         "phishtank",
@@ -647145,13 +645085,6 @@
       ]
     },
     {
-      "domain": "pub-ef3fd80c221d4f8280c3983ba416511b.r2.dev",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "pub-ef462d7acb154774b46edc1fe7338c29.r2.dev",
       "sources": [
         "phishtank",
@@ -648199,7 +646132,6 @@
     {
       "domain": "qt9160.craftum.io",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -648414,6 +646346,13 @@
       "domain": "qvs.ryd.mybluehostin.me",
       "sources": [
         "phishtank"
+      ]
+    },
+    {
+      "domain": "qw6hjh.sbs",
+      "sources": [
+        "phishtank",
+        "phishing_army"
       ]
     },
     {
@@ -649694,13 +647633,6 @@
       ]
     },
     {
-      "domain": "redirection-page-rt20.bolt.host",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "redirectionhoho4645.blogspot.com",
       "sources": [
         "phishtank",
@@ -649958,13 +647890,6 @@
       ]
     },
     {
-      "domain": "registre-euro.org",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "registre-societes-europeennes.org",
       "sources": [
         "phishtank",
@@ -649973,13 +647898,6 @@
     },
     {
       "domain": "registro-cita-digital-agfdb-2026.cr-web.workers.dev",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "registro.financiamientoempresarialweb.click",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -650517,13 +648435,6 @@
       "domain": "resourcesrcpsess6029845679008.w3spaces.com",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "resplendent-souffle-d9c72f.netlify.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -651140,13 +649051,6 @@
       ]
     },
     {
-      "domain": "ripplify.shop",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "ristek.link",
       "sources": [
         "phishtank",
@@ -651299,7 +649203,6 @@
     {
       "domain": "robiox.com.gr",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -651307,7 +649210,6 @@
     {
       "domain": "roblox.et",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -651636,20 +649538,6 @@
     },
     {
       "domain": "rpu4sc.webwave.dev",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "rsaccount.gamevote.trade",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "rscisi-hguzf-6q7cws-relh.pages.dev",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -652326,6 +650214,13 @@
       ]
     },
     {
+      "domain": "sapoptservice.weebly.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "saps.casaleciarrocca.it",
       "sources": [
         "phishtank",
@@ -652810,7 +650705,6 @@
     {
       "domain": "scudoappwebas.com",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -652837,13 +650731,6 @@
     },
     {
       "domain": "sdf-fatfat.de",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "sdfgete.eu.cc",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -652927,13 +650814,6 @@
     },
     {
       "domain": "search.luminosoocchio.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "second-writers-607799.framer.app",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -653366,13 +651246,6 @@
       "domain": "seeveattbnm.pory.app",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "seg-social.icu",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -654752,13 +652625,6 @@
       ]
     },
     {
-      "domain": "shppebrassil-oficcial.vercel.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "shriramnursingcollege.com",
       "sources": [
         "phishtank",
@@ -654795,6 +652661,13 @@
     },
     {
       "domain": "shxiangfa.cfd",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "si-teweb.htmlkin.io",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -654873,7 +652746,6 @@
     {
       "domain": "sigininverifying.webflow.io",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -655212,12 +653084,6 @@
       ]
     },
     {
-      "domain": "site-xh5jdta5r.godaddysites.com",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "site235744746.fo.team",
       "sources": [
         "phishtank",
@@ -655259,13 +653125,6 @@
     },
     {
       "domain": "sitesgpt.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "sitio.weboficialdebcpv.online",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -655693,13 +653552,6 @@
     },
     {
       "domain": "smbc-nuiczc.ccwu.cc",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "smbc-nuiwe.ccwu.cc",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -656187,6 +654039,13 @@
       ]
     },
     {
+      "domain": "solicitartdcbnc2026ahora.zya.me",
+      "sources": [
+        "openphish",
+        "phishtank"
+      ]
+    },
+    {
       "domain": "solicitesbnc1970.unaux.com",
       "sources": [
         "phishtank"
@@ -656213,6 +654072,13 @@
       ]
     },
     {
+      "domain": "sollucionesenllnea.xyz",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "solocita-ecuador.lovable.app",
       "sources": [
         "phishtank",
@@ -656223,13 +654089,6 @@
       "domain": "solocitudes07.iceiy.com",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "solucionespichinch.wixsite.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -656499,13 +654358,6 @@
     },
     {
       "domain": "sp11ct-polnix-biz8-zarsel-havrek.pages.dev",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "sp11ct-velnor-biz8-prasik-lomzer.pages.dev",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -656799,6 +654651,13 @@
       ]
     },
     {
+      "domain": "sparkmails.sviluppo.host",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "spartanuruguay.com.uy",
       "sources": [
         "phishtank",
@@ -656864,6 +654723,12 @@
       "sources": [
         "phishtank",
         "phishing_army"
+      ]
+    },
+    {
+      "domain": "spectrum0127812.weeblysite.com",
+      "sources": [
+        "phishtank"
       ]
     },
     {
@@ -657446,13 +655311,6 @@
       ]
     },
     {
-      "domain": "stately-smakager-7ae726.netlify.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "statementupdatemailbox.weebly.com",
       "sources": [
         "phishtank",
@@ -657529,13 +655387,6 @@
     },
     {
       "domain": "stella-pink-nine.vercel.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "step5-62e6a.firebaseapp.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -657939,13 +655790,6 @@
       ]
     },
     {
-      "domain": "suitestartr.wixstudio.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "suivi5687s.serv4571563.pro",
       "sources": [
         "phishtank",
@@ -658040,6 +655884,13 @@
       ]
     },
     {
+      "domain": "sunrisech7.weebly.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "super-sim3.vercel.app",
       "sources": [
         "phishtank",
@@ -658103,13 +655954,6 @@
     },
     {
       "domain": "suportecliente-app.site",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "suportegerencialpj.app",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -660125,13 +657969,6 @@
       ]
     },
     {
-      "domain": "thetech-avenues.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "thiagoh723-blip.github.io",
       "sources": [
         "phishtank",
@@ -660194,13 +658031,6 @@
     },
     {
       "domain": "threadandvelcrotfr.firebaseapp.com",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "threatdefender.info",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -660538,13 +658368,6 @@
       "domain": "tmuellerbe54.myportfolio.com",
       "sources": [
         "phishtank"
-      ]
-    },
-    {
-      "domain": "tn.vfggbhj.cyou",
-      "sources": [
-        "phishtank",
-        "phishing_army"
       ]
     },
     {
@@ -661468,13 +659291,6 @@
       ]
     },
     {
-      "domain": "trgirisacikdenizkayit.vercel.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "trial-eum-clientnsv4-s.akamaihd.net",
       "sources": [
         "phishtank",
@@ -661626,6 +659442,7 @@
     {
       "domain": "trustwallet.com-acc.cc",
       "sources": [
+        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -661648,7 +659465,6 @@
     {
       "domain": "trustwallet.com-user.cc",
       "sources": [
-        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -661919,13 +659735,6 @@
     },
     {
       "domain": "tuprestamoaqui.sbs",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "turbizmail.weebly.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -663722,13 +661531,6 @@
       ]
     },
     {
-      "domain": "usuariosvirtual2026.infinityfree.me",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "usw.soundestlink.com",
       "sources": [
         "phishtank"
@@ -663975,13 +661777,6 @@
       ]
     },
     {
-      "domain": "v0-portalsodresantoro.vercel.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "v0-superoddth2.vercel.app",
       "sources": [
         "phishtank",
@@ -664071,13 +661866,6 @@
     },
     {
       "domain": "validar-acceso.freepage.cc",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "validar-iti-digital.pages.dev",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -664597,6 +662385,14 @@
       ]
     },
     {
+      "domain": "verified-page-new-2358.netlify.app",
+      "sources": [
+        "openphish",
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "verified-violation.github.io",
       "sources": [
         "phishtank",
@@ -664619,6 +662415,14 @@
     {
       "domain": "verifiepost.web.app",
       "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "verifier-att-bellsouth-sign-in-e8eb7b.webflow.io",
+      "sources": [
+        "openphish",
         "phishtank",
         "phishing_army"
       ]
@@ -664947,13 +662751,6 @@
     },
     {
       "domain": "vertiv-command-center.pages.dev",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "veslcu.sucertuishosteaservieoaopsomoamp.shop",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -666911,13 +664708,6 @@
       ]
     },
     {
-      "domain": "webmaill-029949.netlify.app",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "webmaillll-login.duckdns.org",
       "sources": [
         "phishtank",
@@ -667037,6 +664827,13 @@
     },
     {
       "domain": "webseth.com",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "websfr.weebly.com",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -667389,6 +665186,13 @@
       ]
     },
     {
+      "domain": "wgainxyqytxhqwnfqila.supabase.co",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "wgy-df.firebaseapp.com",
       "sources": [
         "phishtank",
@@ -667674,6 +665478,12 @@
       ]
     },
     {
+      "domain": "wokiom.hosted.phplist.com",
+      "sources": [
+        "phishtank"
+      ]
+    },
+    {
       "domain": "womenadventurenetwork.com",
       "sources": [
         "phishtank",
@@ -667856,6 +665666,13 @@
       "domain": "ws0utlouk365servic.iceiy.com",
       "sources": [
         "phishtank"
+      ]
+    },
+    {
+      "domain": "ws5skp.icu",
+      "sources": [
+        "phishtank",
+        "phishing_army"
       ]
     },
     {
@@ -668302,6 +666119,13 @@
       ]
     },
     {
+      "domain": "x9xgju.sbs",
+      "sources": [
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "xaman-wallt-extension.square.site",
       "sources": [
         "phishtank",
@@ -668487,12 +666311,6 @@
       ]
     },
     {
-      "domain": "xflnitycomcast.weeblysite.com",
-      "sources": [
-        "phishtank"
-      ]
-    },
-    {
       "domain": "xfnty-102907.square.site",
       "sources": [
         "phishtank",
@@ -668577,13 +666395,6 @@
     },
     {
       "domain": "xkaiwas.cfd",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "xkaiwtf.cfd",
       "sources": [
         "phishtank",
         "phishing_army"
@@ -669025,13 +666836,6 @@
       ]
     },
     {
-      "domain": "y4k7n2z.pics",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "y53a09txb5ntt-pages-dev.translate.goog",
       "sources": [
         "phishtank",
@@ -669260,13 +667064,6 @@
     },
     {
       "domain": "yip.su",
-      "sources": [
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "yirooo.com",
       "sources": [
         "phishtank",
         "phishing_army"
