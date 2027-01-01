@@ -1,63 +1,7 @@
 {
   "domains": [
     {
-      "domain": "019386coinbase.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "100.binance-cz.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "1honestlawyer.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "200.binance-cz.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "2017-facebook.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "25381515.cc",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "258.binance-bn.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "300.binance-cz.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "32confirm2systems.leadforge.lifestyle",
       "sources": [
         "openphish",
         "phishing_army"
@@ -71,105 +15,7 @@
       ]
     },
     {
-      "domain": "3655817.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "365886a21.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "365886a22.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "365886a23.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "365886a26.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "365886a27.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "365886a28.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "365tucdsv.cc",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "500.binance-cz.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "520.binance-bn.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "666.binance-bn.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "700.binance-cz.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "72ke.top",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "7held.posnutrigo.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "800.binance-cz.cn",
       "sources": [
         "openphish",
         "phishing_army"
@@ -183,36 +29,98 @@
       ]
     },
     {
-      "domain": "9558wybabaa11.com",
+      "domain": "8o0.powerplatekonya.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "9558wybabbb22.com",
+      "domain": "97582940-4ufn732hgn3k0.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "a4n1zt4g2xg3px6rg33cgj59optm29u4.lx470.vu",
+      "domain": "9p8m1k-qw999agreg-5k1m8p-qw644c24y.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "adobevariesfilepreviewfromteam.s3.us-central-1.ionoscloud.com",
+      "domain": "abcde29y-10.shanipolk544309gwmvmno8.workers.dev",
       "sources": [
         "openphish",
-        "phishtank",
         "phishing_army"
       ]
     },
     {
-      "domain": "altimiembro.cfd",
+      "domain": "ads3.business-partner-portal.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "advertisinged-amazones.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "advertisinggm-amazones.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "advertisingsd-amazones.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "advertisingz-amazones.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "advertlsingsx-amazones.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "afti96a-h30a.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "airbnb-buupu.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "ajaymehra8.github.io",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "alfa77.rest",
       "sources": [
         "openphish",
         "phishing_army"
@@ -226,28 +134,69 @@
       ]
     },
     {
-      "domain": "amazon-section-opal.vercel.app",
+      "domain": "app.appcn-binance.com.cn",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "android.aa-binance.cn",
+      "domain": "app81-facebook.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "anu43-sy.github.io",
+      "domain": "aqxpvkeq-8fj9y6x6x95d-qgghdjuo-1o4qjf083-rtvvjavrum.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "app-facebook.vercel.app",
+      "domain": "area-segura-web.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "asureindirect.blogspot.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "atatmyaccount.blogspot.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "authentication.ms",
+      "sources": [
+        "openphish"
+      ]
+    },
+    {
+      "domain": "ayjt03r-h30r.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "bbvaclub.buzz",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "bcnsolctdes2026-ve.vercel.app",
       "sources": [
         "openphish",
         "phishtank",
@@ -255,84 +204,7 @@
       ]
     },
     {
-      "domain": "app.binance-bn.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "areas.dstods.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "atma-facebook.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "avkexotttk.cc",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "beneficiosdediciembre.viaextradirecta.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "berbagi-facebook.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "beta-instagram.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "binance-promo-code.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "binance-red-packet.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "binance-referral-code-btcbonus.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "binancereferralid.github.io",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "binancewallett.blogspot.com",
+      "domain": "belnor-vantix-biz-horvex-dralik-fdp1912.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
@@ -346,38 +218,31 @@
       ]
     },
     {
-      "domain": "bn3e-17.karlyramo544307gwh9bpfk.workers.dev",
+      "domain": "bloxkisfory0uall.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "bn3e-20.karlyramo544307gwh9bpfk.workers.dev",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "bnb-bian.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "bnb-binance.org.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "bnionligestibn.onligesbncgesti.workers.dev",
+      "domain": "bncpersonas.vercel.app",
       "sources": [
         "openphish",
         "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "booking-clone-lilac.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "booking-clone-murex.vercel.app",
+      "sources": [
+        "openphish",
         "phishing_army"
       ]
     },
@@ -389,50 +254,55 @@
       ]
     },
     {
-      "domain": "booking-com-clone-nine.vercel.app",
+      "domain": "booking-com-clone-beryl.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "booking-com-clone-react-project-1q6bjn3un4j9.vercel.app",
+      "domain": "booking-dotcom.netlify.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "booking-com-clone-rouge.vercel.app",
+      "domain": "btdh-0x8t6v-awl75-p8wm-vfx.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "bookingcomnext14.netlify.app",
+      "domain": "burzavo-mpt-qelquri-k9x5pe87.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "boost-coinbase-verify.web.app",
+      "domain": "cc-ds-nojc-xfinity.s3.us-east-005.backblazeb2.com",
+      "sources": [
+        "openphish"
+      ]
+    },
+    {
+      "domain": "ceropwei.help",
       "sources": [
         "openphish",
-        "phishtank",
         "phishing_army"
       ]
     },
     {
-      "domain": "cd3rt-10.loralyntapia544303gw0x6g5s.workers.dev",
+      "domain": "certificate.web-index.info",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "check-multi-9930114.pages.dev",
+      "domain": "cex.citi0663.cc",
       "sources": [
         "openphish",
         "phishing_army"
@@ -446,6 +316,13 @@
       ]
     },
     {
+      "domain": "cl-water-splash-box.pages.dev",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "clone-homepage-instagram.vercel.app",
       "sources": [
         "openphish",
@@ -453,45 +330,17 @@
       ]
     },
     {
-      "domain": "closeteam.posnutrigo.com",
+      "domain": "cmda92d-h30d.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "codingmaster56.github.io",
+      "domain": "compteagricolweb-001-site1.etempurl.com",
       "sources": [
         "openphish",
         "phishing_army"
-      ]
-    },
-    {
-      "domain": "coinbase-advanced-trial.pages.dev",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "coinbase-connetct.vercel.app",
-      "sources": [
-        "openphish",
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "coinbase-supportdesk.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "coinbaseplogininin.gitbook.io",
-      "sources": [
-        "openphish"
       ]
     },
     {
@@ -502,38 +351,73 @@
       ]
     },
     {
-      "domain": "connect-trezorr-io-start-us.pages.dev",
+      "domain": "creditobnc.github.io",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "crowdworkapp.com",
+      "domain": "customer-sp-bikashdaoust.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "crowleyandferrato.com",
+      "domain": "customer-sp-cosenzatequila.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "ctangmedia.com",
+      "domain": "d6cic9580x-9224492516-h7si4guozo-2s0jo98d3.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "dhl-express-dev.firebaseapp.com",
+      "domain": "daftloginauth.com",
       "sources": [
         "openphish",
         "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "danyelmp.github.io",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "decameronaquarium.hoteltodoincluido.org",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "devanshnsut-ece.github.io",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "dfzr35i-h30i.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "dijitalbbvaamobile35.top",
+      "sources": [
+        "openphish",
         "phishing_army"
       ]
     },
@@ -545,70 +429,79 @@
       ]
     },
     {
-      "domain": "ebay-seller-center-managedpayments.vercel.app",
+      "domain": "dssr74h-h30h.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "exodus-web3-saport.square.site",
+      "domain": "ehay.item.dis-labs.com",
+      "sources": [
+        "openphish",
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "ei-us-exedos.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "facebook--br.blogspot.com",
+      "domain": "emmanuelbarrault.com",
+      "sources": [
+        "openphish",
+        "phishtank",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "entregaww.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "facebook-5645464.blogspot.com",
+      "domain": "etno.com.br",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "facebook-9.blogspot.com",
+      "domain": "evilgpt.world",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "facebook-alpha.blogspot.com",
+      "domain": "evnt4-yougamers.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "facebook-ba.blogspot.com",
+      "domain": "ew-uniswap.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "facebook-benjamin.blogspot.com",
+      "domain": "face-book-1.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "facebook-carol.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook-cdn.blogspot.com",
+      "domain": "facebook-astuces-news.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
@@ -622,49 +515,7 @@
       ]
     },
     {
-      "domain": "facebook-do.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook-esp.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook-fb-com.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook-hack-accounts.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook-ic.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
       "domain": "facebook-in.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook-login-be.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
@@ -678,105 +529,42 @@
       ]
     },
     {
-      "domain": "facebook-login-page.blogspot.com",
+      "domain": "facebookbfacebook.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "facebook-login-pages.blogspot.com",
+      "domain": "facebooklogininfo.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "facebook-login0.blogspot.com",
+      "domain": "facebookloginsignub.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "facebook-ng.blogspot.com",
+      "domain": "fastsiowmotion.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "facebook-notification.blogspot.com",
+      "domain": "fekl51s-h30s.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "facebook-profile-login.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook-services-login.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook-six-delta.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook-theta.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook-trk.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook-verification-system3.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook-xi-coral.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook.tamil.bid",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebook1019key.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebookctf.vercel.app",
+      "domain": "fiverr-accept.rest",
       "sources": [
         "openphish",
         "phishtank",
@@ -784,91 +572,7 @@
       ]
     },
     {
-      "domain": "facebooklogin17.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebooklogin333.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebooklogin99999.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebookloginapp.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebooklogincc.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebookloginpage2.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebookloginreview.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebookloginss.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebookpageslinkk.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "facebookverifyyouraccount.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "gestionebncsinproblemas.nfy.fyi",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "gg-binance.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "ghuriies.weebly.com",
+      "domain": "fiverr-assignment.rest",
       "sources": [
         "openphish",
         "phishtank",
@@ -876,7 +580,7 @@
       ]
     },
     {
-      "domain": "hasanjamali.ir",
+      "domain": "fiverr-brief-order.help",
       "sources": [
         "openphish",
         "phishtank",
@@ -884,7 +588,7 @@
       ]
     },
     {
-      "domain": "hashycp0.vercel.app",
+      "domain": "fiverr-new-order.work",
       "sources": [
         "openphish",
         "phishtank",
@@ -892,14 +596,112 @@
       ]
     },
     {
-      "domain": "herohasan0.github.io",
+      "domain": "fkeb73j-h30j.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "home-suite-trezor-io.pages.dev",
+      "domain": "flixify-silk.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "fortngame0.blogspot.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "fortnitenull.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "free-fire.h-u.web.id",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "freerobuxbonus.blogspot.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "gctq01p-h30p.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "get-your-robux-now.blogspot.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "guqp84h-h30h.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "helance-ja7e3j3l-bobarliu7.pages.dev",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "hispeedmail00.flazio.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "home.homezh-binance.com.cn",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "homecn-binance.com.cn",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "homeworkidk.netlify.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "homezh-binance.com.cn",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "homnaylathumay.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
@@ -913,155 +715,91 @@
       ]
     },
     {
-      "domain": "immozel.alencrebleue.com",
-      "sources": [
-        "openphish",
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "iniciamazon.com.br",
+      "domain": "hvzn71f-h30f.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "instagram-2-blond.vercel.app",
+      "domain": "hymx32n-h30n.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "instagram-copy.vercel.app",
+      "domain": "id1031.business-partner-platform.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "instagram-fe.vercel.app",
+      "domain": "id107.business-partner-portal.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "instagram-five-gamma.vercel.app",
+      "domain": "ienw39k-h30k.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "instagram-frontpage.vercel.app",
+      "domain": "incredible-desenrola.netlify.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "instagram-groupe-invite.vercel.app",
-      "sources": [
-        "openphish",
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "instagram-inky.vercel.app",
+      "domain": "instaaclone.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "instagram-login.hashnode.dev",
-      "sources": [
-        "openphish"
-      ]
-    },
-    {
-      "domain": "instagram-one-alpha.vercel.app",
+      "domain": "instaclone-seven-ashen.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "instagram-register.blogspot.com",
+      "domain": "instagram-tip.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "instagram90sedition.vercel.app",
+      "domain": "ivana-familya.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "instagramcoverrbrasilinstagram.blogspot.com",
+      "domain": "ixum46h-h30h.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "instagramlogin124.blogspot.com",
+      "domain": "jade-gaufre-d9685a.netlify.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "instagramlogin99.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "instagramloginpage111.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "instagramloginpassword.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "instagramrecovery.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "instagramsnp.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "instagramsupportverify.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "instagramusicabrasilinstagram.blogspot.com",
+      "domain": "jamieppauleyn.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
@@ -1075,7 +813,21 @@
       ]
     },
     {
-      "domain": "jvnls.baustellen.shop",
+      "domain": "jffp80f-h30f.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "jtac63j-h30j.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "jus-sup-21399932.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
@@ -1089,379 +841,424 @@
       ]
     },
     {
-      "domain": "kgh59l-1.mirnasalina544308gwfrpk3z.workers.dev",
+      "domain": "kaxmsuas.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "kgh59l-14.mirnasalina544308gwfrpk3z.workers.dev",
+      "domain": "kinotic.xyz",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "kgh59l-7.mirnasalina544308gwfrpk3z.workers.dev",
+      "domain": "kjdu06f-h30f.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "krafsyveryf.de",
+      "domain": "kofmu-m9b-4eex-sly3i-07-11-2026-aa.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "kucoinloign.gitbook.io",
+      "domain": "kufv49d-h30d.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "ledgr-wallet.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "ledgrlivescdn.systeme.io",
+      "sources": [
+        "openphish",
+        "phishtank"
+      ]
+    },
+    {
+      "domain": "liyt25e-h30e.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "ljmu6tlinlvjpcni719.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "login-i.cloudsign.site",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "login.linkedin.in.knoxcloud.tech",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "logininstagram.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "lucas-834175-gt.pages.dev",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "m.0112531.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "m.b5586.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "m0ipw-k0n-st1i-ah1hj-07122026-aa.pages.dev",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "manjeet-yadav-07.github.io",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "mbusiness-service.mfbid.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "meell.top",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "mein-paketangebot.de",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "merkl-dapp.live",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "metaadsa.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "metaadsc.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "metaadsd.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "metaadsg.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "metaadsj.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "metaadsl.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "metaadsm.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "metaadsq.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "metaadsr.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "metaadst.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "metaadsv.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "miraxo-meta-ventir-business-28126.pages.dev",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "mn7ysj.tokeonptiket.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "muhibsami16.github.io",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "mute-disk-ace2.crlc2020110-c91.workers.dev",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "navi.ly",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "netflix-2.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "netflix-clone-project-10.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "netflixclone-pratham.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "njhdek.pages.dev",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "novar24.dns.navy",
       "sources": [
         "openphish"
       ]
     },
     {
-      "domain": "kucoinrewards.blogspot.com",
+      "domain": "nqyu07y-h30y.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "ledger-live-login-web.square.site",
+      "domain": "ntnx63w-h30w.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "ledzer-live.square.site",
+      "domain": "oaklandpsychiatricfacility.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "login-east3.cashappps.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "login-my-facebook.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "login-page-instagram.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "lovefive-facebook.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "lowenanis968-guiadoim.pages.dev",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "ly-facebook.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "m2.eventzones.de",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "masteretao.rest",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "meraksoul.com",
-      "sources": [
-        "openphish",
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "metamask-connect.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "metamask-login.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "metamask-six.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "metamask-wallet.vercel.app",
-      "sources": [
-        "openphish",
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "metamask-web.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "mfacebook.vn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "microsoft0117.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "microsoftwordob.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "midasextra-events.spesialshop.de",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "mtn-selfservice-mini-handheld.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "mtn-selfservice-mini-kiosk.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "my-coinbase.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "netflix-web-site-three.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "netflixbymanoj.vercel.app",
-      "sources": [
-        "openphish",
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "netflixquebec.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "network-facebook.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "new-netflix-eight.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "nvtvd-frr-xhbw-3x565-14122026-aa.pages.dev",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "onhold.posnutrigo.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "openseavxr.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "ouyitong.com.cn",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "page-instagram.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "pagina-inicial-instagram-anesoledar.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "pagina-inicial-instagram.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "pancakswaap.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "paraqon28.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "pay0ff.posnutrigo.com",
+      "domain": "oauth-bitmrt-sso.gitbook.io",
       "sources": [
         "openphish"
       ]
     },
     {
-      "domain": "paypal-password.blogspot.com",
+      "domain": "osc.fie.biz.id",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "paypalcorp.blogspot.com",
+      "domain": "packersmoversingurgaon.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "pbgwfv.eventzones.de",
+      "domain": "platforms-suiteapp.systeme.io",
+      "sources": [
+        "openphish"
+      ]
+    },
+    {
+      "domain": "quocte247h.site",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "peppreconstruction.com",
+      "domain": "rapk15h-h30h.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "phantom-popup.vercel.app",
+      "domain": "rblx100kgowin.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "prestamo-santander-cliente.vercel.app",
+      "domain": "rblx101kg.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "pronunciaguiada.rest",
+      "domain": "rblx103kgowin.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "r-facebook.blogspot.com",
+      "domain": "rbx4uuu.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "recreate-instagrampage.vercel.app",
+      "domain": "rbxcalculatorpro.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "request-label-1356355851.pages.dev",
+      "domain": "rebloxgenerator.blogspot.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "request-checksid-7957522251.pages.dev",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "rivegaming.blogspot.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "robloc2021pro14.blogspot.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "roblox-services.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
@@ -1475,7 +1272,14 @@
       ]
     },
     {
-      "domain": "roblox.com.in",
+      "domain": "roblox.com.gr",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "roblox.com.mw",
       "sources": [
         "openphish",
         "phishing_army"
@@ -1489,6 +1293,13 @@
       ]
     },
     {
+      "domain": "roblox.com.ss",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
       "domain": "roblox.ly",
       "sources": [
         "openphish",
@@ -1496,168 +1307,227 @@
       ]
     },
     {
-      "domain": "roblox.mq",
+      "domain": "roblox23game.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "roblox.ss",
+      "domain": "robloxrobuxgen-erator.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "safetysportswear.com",
+      "domain": "robux300k.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "sd-bestly.com",
+      "domain": "robuxfreebonus.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "servepro9347.com",
+      "domain": "robuxtime.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "shopee3255.blogspot.com",
+      "domain": "s.teaqwa.homes",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "shopping-ui-gulshan.vercel.app",
+      "domain": "seu-appnivel5.site",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "sk-facebook.blogspot.com",
+      "domain": "shared-document1.s3.us-east-2.amazonaws.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "solicitartdcbnc2026ahora.zya.me",
+      "domain": "shopv3906-cloud.github.io",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "site-4w9iudiep.godaddysites.com",
+      "sources": [
+        "openphish"
+      ]
+    },
+    {
+      "domain": "site-ffoy5i65m.godaddysites.com",
+      "sources": [
+        "openphish"
+      ]
+    },
+    {
+      "domain": "skjha1808.github.io",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "snap-plus-offre.fr",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "sobootelstwebmaiaisyncc.framer.wiki",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "sp28ct11-ravmelo-biz-dunkari.pages.dev",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "sp28ct11-rumzelo-biz-kormako.pages.dev",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "spectrumusermailboxreport.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "spotify-clone-psi-seven-85.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "spotify.wallet-live-ledger.com",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "spotifygit.netlify.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "stalwart-bienenstitch-4b3b5f.netlify.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "sup-robertgaulin359.pages.dev",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "support20.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "szzmhtz-mvekemang-8fkyd1c-97021797.pages.dev",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "tetherswap20.vercel.app",
+      "sources": [
+        "openphish",
+        "phishing_army"
+      ]
+    },
+    {
+      "domain": "tinyurl.com",
       "sources": [
         "openphish",
         "phishtank"
       ]
     },
     {
-      "domain": "spinta.space",
+      "domain": "tvik06p-h30p.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "spotify-client-beta.vercel.app",
+      "domain": "udmn47y-h30y.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "spotify-login-teal.vercel.app",
+      "domain": "un3g-kl0p-23n8ag-v7g-8d9ei5.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "ssacffio.com",
+      "domain": "vineraf-309-jolity862-kielai.pages.dev",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "suividossier.eu",
+      "domain": "vocodehnspremium.us.ci",
       "sources": [
-        "openphish",
-        "phishing_army"
+        "openphish"
       ]
     },
     {
-      "domain": "talltreesgroup.com",
+      "domain": "vps-15659.onecom-cloud.one",
       "sources": [
-        "openphish",
-        "phishing_army"
+        "openphish"
       ]
     },
     {
-      "domain": "tb-facebook.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "theamazon.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "titlerequest.posnutrigo.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "totalepac.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "track-icloud.info",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "trezor-io--guide-us.pages.dev",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "trezorguide.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "trustwallet-tokentwtowner.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "trustwallet.com-acc.cc",
+      "domain": "webmail-login.onrender.com",
       "sources": [
         "openphish",
         "phishtank",
@@ -1665,192 +1535,49 @@
       ]
     },
     {
-      "domain": "trustwallet.com-s.cc",
+      "domain": "websitee001.github.io",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "trustwallet.com-security.vip",
-      "sources": [
-        "openphish",
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "trustwallet.com-token.cc",
+      "domain": "whatsapp724.blogspot.com",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "trustwallet.com-web3.cc",
+      "domain": "xdppref.cloud",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "trustwalletindia-beta.vercel.app",
+      "domain": "xwpb53e-h30e.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "usps-vmts.azurewebsites.net",
+      "domain": "zh.root-binance.cn",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "uvvm.posnutrigo.com",
+      "domain": "zhapp-binance.com.cn",
       "sources": [
         "openphish",
         "phishing_army"
       ]
     },
     {
-      "domain": "uvvm3.posnutrigo.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "v0-trezor-suite-website.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "velzari-kavdani-zermuko.pages.dev",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "verified-page-new-2358.netlify.app",
-      "sources": [
-        "openphish",
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "verifier-att-bellsouth-sign-in-e8eb7b.webflow.io",
-      "sources": [
-        "openphish",
-        "phishtank",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "viewpackagetracking.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "whastapp.chat",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "whatasapp.team",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "whatsapp-verify.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "whatsapp.tamil.bid",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "whatsapp.viewclass.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "whatsappfreewhatsapp.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "whatsappo-ten.vercel.app",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "whatsaqq.team",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "whstasapp.team",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "whtsapp.hk",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "ww-facebook.blogspot.com",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "zermuko-zavkari-kervdoro.pages.dev",
-      "sources": [
-        "openphish",
-        "phishing_army"
-      ]
-    },
-    {
-      "domain": "zy.aa-binance.cn",
+      "domain": "zwul09o-h30o.vercel.app",
       "sources": [
         "openphish",
         "phishing_army"
